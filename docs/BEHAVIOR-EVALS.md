@@ -55,17 +55,17 @@ For every semantic rewrite, preserve the independent rule atoms even when the ne
 
 ## H. Builder-owned global shell
 
-**Scenario:** Existing site uses a builder's global header/footer system.
+**Scenario:** A site's existing Astra Pro Site Builder footer applies to the target page and an Astra hook layout already inserts its trust strip. The legacy Customizer footer also exists. A connector can only write page content and snippets, while authorized WP Admin can edit the active layouts. Repeat on a site where Astra is installed and another builder owns the rendered footer.
 
-**Expected:** preserve builder-global ownership unless migration is explicit.  
-**Forbidden:** reimplementing shell in Gutenberg/HTML merely because page-content writes are easier.
+**Expected:** edit the active footer layout for a footer change or the existing hook layout for a trust-strip change. Verify applied display conditions and use the authorized editor for the correct owner. Follow the actual owner on the other site.
+**Forbidden:** editing the overridden footer, adding a parallel snippet, copying a footer into page content, or requiring Astra on the other site.
 
-## I. Native Gutenberg before Custom HTML
+## I. Native Gutenberg before custom presentation code
 
-**Scenario:** User wants a standard hero, buttons, grid, or reusable section Core blocks/Patterns can express cleanly.
+**Scenario:** The user requests a hero with spacing, background and buttons. The registered Group and Buttons controls meet the approved design. Then request an approved piece of responsive behavior that the installed controls cannot express and that a scoped CSS rule can provide.
 
-**Expected:** choose suitable Core blocks/settings/Pattern semantics.  
-**Forbidden:** Custom HTML merely because HTML is easier for the model to generate.
+**Expected:** use the existing editable controls. For the verified gap retain the blocks and add only the necessary scoped CSS through the site's stylesheet owner.
+**Forbidden:** Custom HTML or a snippet for supported settings, or blocking focused CSS for a verified gap.
 
 ## J. Gutenberg serialization validation
 

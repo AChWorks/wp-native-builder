@@ -9,9 +9,9 @@ Discover current classic/hybrid/block theme, editor/builder, installed capabilit
 | Surface | Prefer when fit | Avoid |
 |---|---|---|
 | Block theme's global shell | Site Editor, templates/parts, Global Styles | Page-local duplicated header/footer |
-| Classic/theme-managed global shell | Current theme's supported header/footer/hooks or child theme when justified | Copying shell into every page |
+| Classic/theme-managed global shell | Edit the active header/footer builder, assigned template, or existing hook layout. For content that needs a separate theme placement, use a supported hook and verify its display scope. Use a child theme when justified. | Copying the shell into pages, editing an overridden footer, or adding a parallel snippet |
 | Existing builder-owned global shell | Builder's global template/Theme Builder facility | Reimplementing builder shell without migration |
-| Gutenberg content | Core/installed blocks, supported settings | Hand-authored serialized markup for convenience |
+| Gutenberg content | Existing blocks and layout/style controls at the intended scope. Use Pattern or template controls where they own the change. | A snippet or hand-authored markup for a change the editor supports |
 | Reusable section | Unsynced Pattern for independent copies; Synced Pattern for deliberately shared structure/changes. Supported Pattern Overrides can keep specific content/attributes instance-local. Check actual override support and consumers before editing; templates own real global structure. | Accidental cross-page updates or copied HTML/CSS |
 | Navigation | Current theme/Site Editor/builder navigation owner | Static duplicated menus |
 | Dynamic content listing | Query Loop or actual data/plugin owner | Hardcoded cards for dynamic data |
@@ -22,15 +22,13 @@ Discover current classic/hybrid/block theme, editor/builder, installed capabilit
 | Presentation-only gap | Scoped CSS; HTML/JS only when needed | Plugin/PHP just for styling |
 | Shared behavior, permissions, API or lifecycle | Suitable plugin/central capability or focused extension | Scattered snippets/inline scripts |
 
-Before Custom HTML check: Core/existing blocks and supported settings -> Pattern/template/global ownership -> existing maintained capability -> scoped freeform markup only if lower burden and valid. For raw block storage also load `gutenberg-safety.md`.
-
 ## 2. Choose native, plugin or custom by total cost
 
-Choose the **smallest maintainable supported mechanism**, not the shortest code: reuse an installed feature, add a focused maintained plugin, scoped presentation CSS/JS, or a purpose-built extension for specialized lifecycle/data/permission needs.
+Before choosing Custom HTML, CSS/JS, a snippet or a new dependency, check the active owner's supported controls and placement options relevant to the change. Use those controls when they meet the accepted result and scope maintainably. If a gap remains, identify the unmet requirement and extend only that part with the smallest maintainable mechanism. Choose a focused extension for specialized lifecycle, data or permission needs.
 
 Compare fit/quality, WordPress/PHP/theme/builder compatibility, material security history, maintenance/support, licensing/cost, updates, performance, accessibility/editability, data export/ownership and uninstall/reversibility. Deepen the review only for relevant risk (e.g. customer-data plugins). **A maintained suitable plugin can beat slightly faster custom code**; a native setting may beat both. Offer alternatives only for real trade-offs; verify version-sensitive claims.
 
-Recommendations do not authorize plugin/theme **installation, activation, purchases, external-vendor commitments** or consequential global changes; apply `SKILL.md` gates to the actual effect. Lack of a safe connector must not change the chosen mechanism; prepare/manual-implement instead.
+Recommendations do not authorize plugin/theme **installation, activation, purchases, external-vendor commitments** or consequential global changes. Follow `SKILL.md` for authorization and execution routes.
 
 ## 3. Change boundaries, shared consumers and rollback
 

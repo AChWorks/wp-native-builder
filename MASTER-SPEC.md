@@ -106,7 +106,7 @@ current suitable owner/mechanism
   -> smallest purpose-built extension when lifecycle/data/API/permissions justify it
 ```
 
-Global shell/header/footer/navigation/template/reusable surfaces must resolve their actual Site Editor/theme/builder owner before page-local markup is considered. A local form/page/component edit must not affect another just because they share a plugin, CSS selector, script, option or hook; use the explicit isolation and consumer-impact contract in `references/implementation-decisions.md`. Gutenberg content checks Core blocks/settings/Patterns/template ownership before Custom HTML. Existing CPT/taxonomy/ACF, forms, WooCommerce presentation, and other mature data/function owners are reused when fit.
+Global shell/header/footer/navigation/template/reusable surfaces must resolve their active owner. Use suitable controls for the accepted outcome and scope. A custom addition addresses a specific remaining gap. A local form/page/component edit must protect other consumers of its shared owner. The mechanism and impact procedures are in `references/implementation-decisions.md`.
 
 There is **no named vendor/technology preset**. Inspect actual Core/theme/builder/plugin options and choose by fit, security, compatibility, accessibility, quality, performance, licensing, ongoing support/editability, portability and rollback. Historical examples are not recommendations or migration targets.
 

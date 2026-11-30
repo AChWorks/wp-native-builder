@@ -105,6 +105,7 @@ def validate(root: Path, *, quiet: bool = False) -> int:
     contains("block-theme stored override owner", impl, "wp_template", "wp_template_part", "override matching theme template/part files", "active rendered version")
     contains("english slug is preference, not SEO law", impl, "maintainer naming default", "not a universal SEO rule", "Google requires English URLs")
     contains("plugin-vs-code economics", impl, "plugin can beat", "custom code", "licensing")
+    contains("custom presentation requires a real capability gap", impl, "check the active owner's supported controls and placement options", "identify the unmet requirement", "extend only that part")
     contains("install activation permission", impl, "installation", "activation", "external-vendor commitments")
     contains("scope classification and protected consumers", impl, "local, reused/shared or global", "protected non-targets")
     contains("Synced Pattern update semantics", impl, "Unsynced Pattern", "Synced Pattern for deliberately shared structure/changes")

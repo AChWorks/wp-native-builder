@@ -63,6 +63,10 @@ class RuntimeContractTests(unittest.TestCase):
         self.mutate("SKILL.md", find="protect out-of-scope consumers", replace="ignore out-of-scope consumers")
         self.assert_rejected("change isolation")
 
+    def test_custom_presentation_checks_active_capability_first(self) -> None:
+        self.mutate("references/implementation-decisions.md", find="check the active owner's supported controls and placement options", replace="choose any available custom code tool")
+        self.assert_rejected("custom presentation requires a real capability gap")
+
     def test_representative_non_target_verification_required(self) -> None:
         self.mutate("references/implementation-decisions.md", find="representative at-risk non-target consumers", replace="other consumers")
         self.assert_rejected("verify representative")
