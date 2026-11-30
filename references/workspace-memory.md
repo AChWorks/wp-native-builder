@@ -1,6 +1,6 @@
 # Durable Project Sources: Recovery and Safe Writes
 
-Load when durable project state or cross-chat recovery matters: an accessible authorized Workspace, repository, project folder or other supported durable source. `project-workflow.md` owns **what** the Brief, domain documents and tasks mean; this reference alone owns **how** to discover, persist, recover and protect them. **Chat history and assistant Memory are not durable authorities.** Never invent a store, site, capability, write or recovery result.
+`project-workflow.md` owns **what** the Brief, domain documents and tasks mean. This reference owns **how** to discover, persist, recover and protect them. **Chat history and assistant Memory are not durable authorities.** Never invent a store, site, capability, write or recovery result.
 
 ## 1. Use the actual durable owner
 
@@ -30,7 +30,7 @@ RESOLVE project + EXACT SITE from current instruction or bound durable record
 
 ### Prepare a prompt for the next chat
 
-For a requested chat switch, finish any in-scope work the user asked to complete first. Apply step 4 to outstanding changes. Give the user one copy-ready prompt that invokes `wp-native-builder` and asks the next chat to recover and continue. Include enough to locate the exact project, site and active work, the nearest authoritative records, and the next safe action or condition for resuming. Refer to saved decisions and approval evidence where accessible. Preserve scope and pending gates. If relevant state cannot be saved or reached from the next chat, say so and include only indispensable non-sensitive context, distinguishing verified facts from unresolved gaps.
+For a requested chat switch, finish any in-scope work the user asked to complete first. Apply step 4 to outstanding changes. Give the user one copy-ready prompt that invokes `wp-native-builder` and asks the next chat to recover and continue. Include the exact project/site and active target, a locator for the owning task or nearest relevant record, and a brief next safe action or resume condition. Preserve scope and pending gates. Link to accessible details in their owning records. If relevant state cannot be saved or reached from the next chat, say so and carry only indispensable non-sensitive facts, distinguishing them from unresolved gaps.
 
 ## 3. Canonical document/task graph
 
