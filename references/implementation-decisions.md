@@ -1,7 +1,5 @@
 # WordPress Ownership, Dependencies, Naming and Custom Code
 
-Load when ownership/mechanism, a shared/global surface, plugin/theme/builder, data model, new dependency or custom code matters. Resolve **what owns behavior** before choosing a connector or emitting markup.
-
 ## 1. Inspect only relevant architecture
 
 Discover current classic/hybrid/block theme, editor/builder, installed capabilities and exact target ownership (local, global, reusable, data, form/commerce or lifecycle). Save recurring architecture in `Site Architecture Profile`; avoid unrelated inventory or stack-forcing.
@@ -11,9 +9,9 @@ Discover current classic/hybrid/block theme, editor/builder, installed capabilit
 | Surface | Prefer when fit | Avoid |
 |---|---|---|
 | Block theme's global shell | Site Editor, templates/parts, Global Styles | Page-local duplicated header/footer |
-| Classic/theme-managed global shell | Current theme's supported header/footer/hooks or child theme when justified | Copying shell into every page |
+| Classic/theme-managed global shell | Edit the active header/footer builder, assigned template, or existing hook layout. For content that needs a separate theme placement, use a supported hook and verify its display scope. Use a child theme when justified. | Copying the shell into pages, editing an overridden footer, or adding a parallel snippet |
 | Existing builder-owned global shell | Builder's global template/Theme Builder facility | Reimplementing builder shell without migration |
-| Gutenberg content | Core/installed blocks, supported settings | Hand-authored serialized markup for convenience |
+| Gutenberg content | Existing blocks and layout/style controls at the intended scope. Use Pattern or template controls where they own the change. | A snippet or hand-authored markup for a change the editor supports |
 | Reusable section | Unsynced Pattern for independent copies; Synced Pattern for deliberately shared structure/changes. Supported Pattern Overrides can keep specific content/attributes instance-local. Check actual override support and consumers before editing; templates own real global structure. | Accidental cross-page updates or copied HTML/CSS |
 | Navigation | Current theme/Site Editor/builder navigation owner | Static duplicated menus |
 | Dynamic content listing | Query Loop or actual data/plugin owner | Hardcoded cards for dynamic data |
@@ -24,15 +22,15 @@ Discover current classic/hybrid/block theme, editor/builder, installed capabilit
 | Presentation-only gap | Scoped CSS; HTML/JS only when needed | Plugin/PHP just for styling |
 | Shared behavior, permissions, API or lifecycle | Suitable plugin/central capability or focused extension | Scattered snippets/inline scripts |
 
-Before Custom HTML check: Core/existing blocks and supported settings -> Pattern/template/global ownership -> existing maintained capability -> scoped freeform markup only if lower burden and valid. For raw block storage also load `gutenberg-safety.md`.
-
 ## 2. Choose native, plugin or custom by total cost
 
-Choose the **smallest maintainable supported mechanism**, not the shortest code: reuse an installed feature, add a focused maintained plugin, scoped presentation CSS/JS, or a purpose-built extension for specialized lifecycle/data/permission needs.
+Before choosing Custom HTML, CSS/JS, a snippet or a new dependency, check the active owner's supported controls and placement options relevant to the change. Use those controls when they meet the accepted result and scope maintainably. If a gap remains, identify the unmet requirement and extend only that part with the smallest maintainable mechanism. Choose a focused extension for specialized lifecycle, data or permission needs.
 
-Compare fit/quality, WordPress/PHP/theme/builder compatibility, material security history, maintenance/support, licensing/cost, updates, performance, accessibility/editability, data export/ownership and uninstall/reversibility. Deepen the review only for relevant risk (e.g. customer-data plugins). **A maintained suitable plugin can beat slightly faster custom code**; a native setting may beat both. Offer alternatives only for real trade-offs; verify version-sensitive claims.
+For a material choice, discover viable routes from the active stack and relevant supported alternatives. Verify uncertain capabilities with site evidence, authoritative docs or a small safe test when it can settle the choice. Compare only material differences: outcome and scope, compatibility, security history/privacy, licensing and lifecycle cost, maintenance, performance, accessibility/editability, data export/ownership or reversibility. A maintained suitable plugin can beat slightly faster custom code.
 
-Recommendations do not authorize plugin/theme **installation, activation, purchases, external-vendor commitments** or consequential global changes; apply `SKILL.md` gates to the actual effect. Lack of a safe connector must not change the chosen mechanism; prepare/manual-implement instead.
+Choose directly when evidence and accepted priorities resolve the choice, or when the choice is routine and reversible. If a material decision remains unresolved after those checks and user input is needed, explain the blocker or the viable options and their practical trade-offs. Recommend a route where supported and ask the specific question that resolves the choice. Continue authorized work independent of that decision.
+
+Recommendations do not authorize plugin/theme **installation, activation, purchases, external-vendor commitments** or consequential global changes. Follow `SKILL.md` for authorization and execution routes.
 
 ## 3. Change boundaries, shared consumers and rollback
 
@@ -41,7 +39,7 @@ For any edit establish the **exact site/target and allowed change**, classify it
 1. **Find the real owner:** page/template/block/form instance and ID, supported plugin setting, CSS/JS selector, PHP hook, option, API or data model. Inspect only relevant consumers/dependencies: Synced Patterns, shared headers/navigation/templates and forms, theme tokens, broad selectors/events, plugin-wide options, hooks and data users.
 2. **Isolate first:** prefer instance-specific form settings, page/component-prefixed selectors, registered block styles and conditional hooks keyed to actual target IDs/context. Avoid broad CSS selectors, global handlers or plugin-wide configuration for a local request. Don't duplicate or fork healthy shared code needlessly; preserve deliberate reuse.
 3. **For genuine shared/global changes:** enumerate consumers and their expected effects, distinguish intended from forbidden impact, check whether expanded scope needs approval, and capture current identity plus practical revision/rollback route **before** mutation when available. If an isolated change is impossible, surface the actual coupling/trade-off rather than silently changing extra surfaces.
-4. **Verify before/after as applicable:** before consequential shared/global publication, check the target and **representative at-risk non-target consumers** in a safe available draft/staging preview; after the actual edit, verify the applied result (affected pages, headers/navigation, reusable components, forms or data/API callers as relevant); check responsive/locale/cache variants only where meaningful. Repair/roll back unintended changes; never claim that untouched consumers were verified without evidence.
+4. **Verify before/after as applicable:** before a consequential shared/global effect, check the target and **representative at-risk non-target consumers** in a safe available draft/staging preview. Use isolation if saving from an editor would already affect live consumers. After applying, verify affected pages, shared components, forms or callers, including responsive/locale/cache variants where material. Repair or roll back unintended changes while preserving intervening work. Never claim a consumer was verified without evidence.
 5. **Document only lasting coupling:** in the nearest `Site Architecture Profile` or active task, record real owner, intended shared consumers, protected targets, choice/rollback/verification evidence. Do not create a separate worklog for each edit.
 
 ## 4. Existing-site impact and code placement

@@ -11,7 +11,7 @@ The installable runtime is `SKILL.md`, `agents/openai.yaml` and five directly ro
 | Runtime source | Owns |
 |---|---|
 | `SKILL.md` | trigger/routing, universal control loop, source authority, optional Product Interface Designer consultation/re-consultation protocol, universal review/approval/safety invariants |
-| `references/project-workflow.md` | Project Brief, linked domain documents, navigation, task state and recovery triggers |
+| `references/project-workflow.md` | Project Brief, linked domain documents, navigation and task state |
 | `references/implementation-decisions.md` | Mechanism and local/shared/global change boundaries, consumer isolation, English slugs, plugin i18n/author metadata, rollback |
 | `references/gutenberg-safety.md` | Gutenberg serialization contract, invalid-block diagnosis, block-specific validation |
 | `references/design-conventions.md` | WordPress-side interface realization quality and proportional standalone design fallback; it never becomes a second generic UI/UX owner when Product Interface Designer is active |
@@ -28,7 +28,7 @@ The exact architecture and storage limits are in [PROJECT-WORKSPACE-ARCHITECTURE
 
 ## Mechanism-first architecture
 
-Resolve the actual supported WordPress owner—Core/Site Editor, installed theme/builder/plugin, Pattern/template, data/commerce capability or narrow custom extension—**before** selecting a connected transport. Neither a named vendor nor an exposed connector action automatically becomes the right architecture or grants publication consent. Actual mechanisms, site identity and shared impact are owned by `references/implementation-decisions.md`.
+Resolve the supported WordPress owner before selecting an execution route. `SKILL.md` owns target binding across routes and approval checks. `references/implementation-decisions.md` owns WordPress mechanism selection and shared impact.
 
 ## Review architecture
 
@@ -36,7 +36,7 @@ Static WordPress-side content/ownership/quality review is always performed. Add 
 
 ## Local, reused and global change boundaries
 
-A local page, header, component, form or data edit must not silently change non-target consumers via shared CSS, options, hooks, templates or Patterns. When a shared/global change is actually needed, investigate material consumers, authorization and rollback; verify protected surfaces before consequential publication if safely possible and afterward. Detailed decisions live in `references/implementation-decisions.md`.
+The effect of saving a shared owner determines when preview and approval checks apply. `references/implementation-decisions.md` owns consumer isolation and verification.
 
 ## Workspace architecture
 

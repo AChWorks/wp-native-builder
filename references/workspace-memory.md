@@ -1,6 +1,6 @@
 # Durable Project Sources: Recovery and Safe Writes
 
-Load when durable project state or cross-chat recovery matters: an accessible authorized Workspace, repository, project folder or other supported durable source. `project-workflow.md` owns **what** the Brief, domain documents and tasks mean; this reference alone owns **how** to discover, persist, recover and protect them. **Chat history and assistant Memory are not durable authorities.** Never invent a store, site, capability, write or recovery result.
+`project-workflow.md` owns **what** the Brief, domain documents and tasks mean. This reference owns **how** to discover, persist, recover and protect them. **Chat history and assistant Memory are not durable authorities.** Never invent a store, site, capability, write or recovery result.
 
 ## 1. Use the actual durable owner
 
@@ -9,7 +9,7 @@ Load when durable project state or cross-chat recovery matters: an accessible au
 | Connected project storage (including WordPress Workspace) | Discover and select actual orientation, list/read and mutation capabilities from exposed tool contracts. **Never assume named tools, required arguments or a provider version**; use only operations that are currently available and authorized. |
 | User-provided GitHub repository / project folder / equivalent durable files | Reuse its established canonical docs and Issue/Task records at their actual paths/IDs and revision guards; do **not** require Workspace, duplicate task tracking or a new fixed directory. |
 | Readable but not writable durable source | Recover its known project facts and verify live state, but do not claim to have saved new progress; surface a write blocker only when future continuity needs an update. |
-| No accessible durable source | Continue manual/session work. State that reliable cross-chat recovery is unavailable until the user supplies an accessible authoritative source; never invent persistence. |
+| No accessible durable source | Continue with available WordPress capabilities and session context. State the limitation when durable recovery matters. |
 
 Persistence can exist even without a WordPress execution connector. Hidden WordPress storage is not proof of project- or user-level isolation: inspect the connected source's real read/write grants before storing cross-team facts. If several stores exist, select the **established authoritative owner per artifact**, link only as needed and never create unsanctioned parallel copies or assume bidirectional synchronization. Preserve existing project conventions; never build a new storage platform for a small bounded edit.
 
@@ -26,7 +26,11 @@ RESOLVE project + EXACT SITE from current instruction or bound durable record
 1. Get a **compact project orientation**: project/site identity and exact target binding, current task/outcome, protected non-target consumers when material, dependency/blocker, review/publish gate, canonical links and **next safe action**. A last-used site, chat history or Memory alone cannot authorize a site. If ambiguity remains, ask for the exact site before site-scoped operations.
 2. Read the **exact bound** active task first, then only the nearest relevant domain sources. Open Project Brief for missing, changed or contradictory project-level intent or launch reconciliation, not for every chat. A resume's suggested focus is not exclusive authority when multiple projects/tasks share a site. Compare reported counts to returned summaries; **bounded/truncated indexes do not prove absence**. Use supported targeted reads; avoid unbounded full-content lists that exceed transport budgets, and do not create duplicates when complete discovery is unavailable.
 3. Verify the relevant **live WordPress** target, current owner and revision before state-dependent changes; rebind if **site/scope drifted**. Durable project notes are not proof of unchanged live configuration. Resume useful work rather than stopping at a recap.
-4. After material progress, update only the source owning a changed decision, target, blocker, task review/delivery state or next action; verify the authoritative result. No chat transcripts, session handoffs or copied inventories.
+4. After material progress, update only the source owning a changed decision, target, blocker, task review/delivery state or next action; verify the authoritative result. Keep chat transcripts, worklogs, handoff prompts and copied snapshots out of project records.
+
+### Prepare a prompt for the next chat
+
+For a requested chat switch, finish any in-scope work the user asked to complete first. Apply step 4 to outstanding changes. Give the user one copy-ready prompt that invokes `wp-native-builder` and asks the next chat to recover and continue. Include the exact project/site and active target, a locator for the owning task or nearest relevant record, and a brief next safe action or resume condition. Preserve scope and pending gates. Link to accessible details in their owning records. If relevant state cannot be saved or reached from the next chat, say so and carry only indispensable non-sensitive facts, distinguishing them from unresolved gaps.
 
 ## 3. Canonical document/task graph
 
@@ -45,4 +49,4 @@ Never store secrets, credentials, full chats, hidden reasoning, copies of live c
 
 ## 5. Failure and manual fallback
 
-One plausible connector/storage failure may be transient: preserve orientation, continue independent safe tasks and rediscover/retry once only when evidence justifies it, including a safe equivalent authoritative route. Do not blindly loop or disguise permission/schema denial. When writes remain unavailable, continue useful manual/non-overwrite work, report the exact blocked mutation, and **never claim a document was saved** without its authoritative result.
+Use the main Skill's transport recovery rules with the write guards above. When durable writes remain unavailable, continue through safe non-overwriting routes, report the exact blocked mutation and verify any claimed persistence.

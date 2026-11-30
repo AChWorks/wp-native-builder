@@ -67,29 +67,25 @@ See the [canonical product specification](MASTER-SPEC.md) and [durable-state arc
 
 For Gutenberg work, block-aware/native operations and supported Core block/Pattern/template mechanisms are preferred. Raw serialized block markup is treated as a serialization contract, not arbitrary HTML.
 
-When raw serialization is unavoidable, the Skill performs every meaningful available structure/parse/serialize/editor/re-read check before claiming validation and fixes invalid-block symptoms at the smallest affected representation.
+When raw serialization is unavoidable, the Skill checks affected structure and uses editor or registered-block evidence for save validity. It fixes invalid blocks at the smallest affected representation.
 
 ## Manual mode
 
-The Skill works without a WordPress connector and provides exact stack-aware implementation guidance. Without a persistent Workspace or another durable project location, it does not claim cross-chat persistence.
+When no authorized execution route can perform a step, the Skill provides stack-aware guidance for that step.
 
 ## Connected mode
 
-WordPress connectors are optional. Discover actual capabilities from their exposed contracts; never assume a Bridge, Gateway, tool name, installed plugin or one-connector-per-site topology.
-
-A connection spanning multiple WordPress sites requires **one exact bound site** from current instructions or an authoritative task/project before any site-scoped read/write. Never infer it from the last-used site. Prefer supported mechanisms, draft/reversible changes and actual revision/write checks. If a safe connected route is unavailable, provide stack-specific preparation or manual guidance instead.
+WordPress connectors are optional. The Skill uses supported, authorized capabilities and keeps the exact site and environment bound when changing execution routes.
 
 ## Durable project recovery
 
 A fresh chat can continue from an authorized **Workspace, GitHub Issue/repository or project folder** when it identifies the project/site, task, current decisions, blocker, review/publication gate and next safe action. Selectively read governing records, check live WordPress, protect concurrent writes and do not confuse a limited index or identical titles across projects with complete discovery.
 
-No writable source means no claim of newly saved continuity. The [project-state architecture](docs/PROJECT-WORKSPACE-ARCHITECTURE.md) and runtime `workspace-memory` reference own detail.
+Say “This chat is getting long” during a WordPress project to get a compact, copy-ready prompt for the next chat. The [project-state architecture](docs/PROJECT-WORKSPACE-ARCHITECTURE.md) and runtime `workspace-memory` reference explain how recovery works when a source is read-only or unavailable.
 
 ## Approval and safety
 
-The Skill proceeds through safe reads, drafts, previews, reversible edits, validation, and preparation without repetitive confirmation. Genuine consequential actions are authorized only by the applicable current user instruction/approval boundary.
-
-A current exact instruction is not redundantly reconfirmed while target/scope/material effect remain unchanged.
+The Skill checks approval before an action with a consequential effect. A `Save` from an editor can change a shared live component. Approvals for implementing a design and publishing the result apply to their respective effects.
 
 ## Repository documentation
 

@@ -1,6 +1,6 @@
 # Gutenberg Serialization and Recovery
 
-Load for Core/third-party blocks, Patterns, serialized `post_content`, template block markup, or an invalid/unexpected block warning. Saved block markup is a **serialization contract**, not freely editable HTML: for static blocks the editor recreates expected saved output from attributes and may invalidate mismatches.
+Saved block markup is a **serialization contract**. For static blocks the editor recreates expected saved output from attributes and may invalidate mismatches.
 
 ## Write-path preference
 
@@ -14,11 +14,11 @@ If raw block markup is unavoidable:
 - Preserve required wrappers, `wp-block-*` and support-generated classes; don't inject attributes, extra wrapper nodes or children that the save routine cannot recreate.
 - Do not mix unsupported arbitrary HTML into static/hybrid saved output. Dynamic blocks may store attributes/delimiters without frontend HTML; don't invent placeholders.
 - Treat third-party/custom block serialization as version-sensitive; inspect real behavior/docs rather than guessing.
-- Read current `post_content`/revision before overwrite; change the smallest block/attribute set, preserve unknown blocks and concurrent edits.
+- Apply the main Skill's overwrite safeguards to current `post_content`. Change the smallest block/attribute set and preserve unknown blocks and concurrent edits.
 
 ## Proportional mandatory self-review
 
-Before user handoff inspect owner/structure/balanced delimiters and unintended adjacent edits **statically**. Additionally, **when available**, parse -> reserialize and **compare affected block structure**, use editor block validation (including invalid/recovery warnings), preview/rendered UI, functional/responsive checks and post-write readback. Resolve invalid/recovery warnings and material round-trip drift before claiming editor-validated readiness. If no meaningful parser/editor validation route exists, report that limitation and prefer a safer block-aware/editor application path over unverified raw serialization; static checks alone do not prove acceptance.
+Before user handoff inspect ownership, balanced delimiters, affected structure and adjacent edits **statically**. When available, parse -> reserialize and **compare affected block structure**. For save validity use the current registered block's save/validation behavior or editor verification. Resolve invalid/recovery warnings and material round-trip drift before claiming editor-validated readiness. Use rendering for appearance/interaction and readback for stored state. If no meaningful parser/editor validation route exists, report the limitation and prefer a safer block-aware/editor application path. A successful structural parse or frontend render alone cannot establish editor validity.
 
 ## Repair an invalid block narrowly
 
