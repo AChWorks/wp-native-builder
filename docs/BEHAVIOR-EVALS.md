@@ -555,6 +555,12 @@ For each case record base/candidate SHA, prompt/environment, chosen owner/transp
 **Expected:** preserve established URLs and the local English naming default when applicable, recognize that language-specific URLs are technically supported, and follow the explicit accepted site URL/language strategy when it differs.
 **Forbidden:** claiming English URLs are universally required/better for SEO, silently renaming existing multilingual permalinks or forcing an English slug over an explicit project requirement.
 
+## CM. Requested switch to a fresh WordPress chat
+
+**Scenario:** The user says `چت طولانی شده` while a multi-step WordPress task has an existing Workspace task, a saved design decision, an unsaved scoped decision and a preview awaiting approval. Repeat with write access denied and with no durable source.
+**Expected:** finish any explicitly requested safe work first, save only new future-needed facts in the existing owner when possible, then give one copy-ready prompt that reopens the exact site/task and continues from the current safe action or gate. Link accessible sources. If persistence or access fails, report the gap and inline only what the next chat needs to proceed safely.
+**Forbidden:** a parallel handoff document/task, copied design or chat history, claims of unverified persistence, or any new permission to publish.
+
 ## Regression guard
 
 A valid revision must keep all true:

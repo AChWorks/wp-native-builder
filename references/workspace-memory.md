@@ -26,7 +26,11 @@ RESOLVE project + EXACT SITE from current instruction or bound durable record
 1. Get a **compact project orientation**: project/site identity and exact target binding, current task/outcome, protected non-target consumers when material, dependency/blocker, review/publish gate, canonical links and **next safe action**. A last-used site, chat history or Memory alone cannot authorize a site. If ambiguity remains, ask for the exact site before site-scoped operations.
 2. Read the **exact bound** active task first, then only the nearest relevant domain sources. Open Project Brief for missing, changed or contradictory project-level intent or launch reconciliation, not for every chat. A resume's suggested focus is not exclusive authority when multiple projects/tasks share a site. Compare reported counts to returned summaries; **bounded/truncated indexes do not prove absence**. Use supported targeted reads; avoid unbounded full-content lists that exceed transport budgets, and do not create duplicates when complete discovery is unavailable.
 3. Verify the relevant **live WordPress** target, current owner and revision before state-dependent changes; rebind if **site/scope drifted**. Durable project notes are not proof of unchanged live configuration. Resume useful work rather than stopping at a recap.
-4. After material progress, update only the source owning a changed decision, target, blocker, task review/delivery state or next action; verify the authoritative result. No chat transcripts, session handoffs or copied inventories.
+4. After material progress, update only the source owning a changed decision, target, blocker, task review/delivery state or next action; verify the authoritative result. Keep chat transcripts, worklogs, handoff prompts and copied snapshots out of project records.
+
+### Prepare a prompt for the next chat
+
+For a requested chat switch, finish any in-scope work the user asked to complete first. Apply step 4 to outstanding changes. Give the user one copy-ready prompt that invokes `wp-native-builder` and asks the next chat to recover and continue. Include enough to locate the exact project, site and active work, the nearest authoritative records, and the next safe action or condition for resuming. Refer to saved decisions and approval evidence where accessible. Preserve scope and pending gates. If relevant state cannot be saved or reached from the next chat, say so and include only indispensable non-sensitive context, distinguishing verified facts from unresolved gaps.
 
 ## 3. Canonical document/task graph
 

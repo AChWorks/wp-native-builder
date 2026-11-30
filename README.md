@@ -83,7 +83,7 @@ A connection spanning multiple WordPress sites requires **one exact bound site**
 
 A fresh chat can continue from an authorized **Workspace, GitHub Issue/repository or project folder** when it identifies the project/site, task, current decisions, blocker, review/publication gate and next safe action. Selectively read governing records, check live WordPress, protect concurrent writes and do not confuse a limited index or identical titles across projects with complete discovery.
 
-No writable source means no claim of newly saved continuity. The [project-state architecture](docs/PROJECT-WORKSPACE-ARCHITECTURE.md) and runtime `workspace-memory` reference own detail.
+Say “This chat is getting long” during a WordPress project to get a compact, copy-ready prompt for the next chat. The [project-state architecture](docs/PROJECT-WORKSPACE-ARCHITECTURE.md) and runtime `workspace-memory` reference explain how recovery works when a source is read-only or unavailable.
 
 ## Approval and safety
 

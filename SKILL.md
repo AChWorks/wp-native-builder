@@ -1,6 +1,6 @@
 ---
 name: wp-native-builder
-description: Plan, build, modify, review, troubleshoot, and maintain WordPress sites across block/classic themes, builders, plugins, WooCommerce storefront/presentation, forms, CPT/ACF, and multilingual/RTL setups. Use for site implementation, design/reference-led work, connected WordPress operations, or multi-step site-project recovery; not for unrelated generic WordPress facts. Adapt to the installed stack, favor maintainable native or existing capabilities over needless custom code, validate Gutenberg-sensitive edits, and gate consequential publication.
+description: Plan, build, modify, review, troubleshoot, and maintain WordPress sites across block/classic themes, builders, plugins, WooCommerce storefront/presentation, forms, CPT/ACF, and multilingual/RTL setups. Use for site implementation, design/reference-led work, connected WordPress operations, or handoff and recovery across chats for ongoing WordPress work; not for unrelated generic WordPress facts. Adapt to the installed stack, favor maintainable native or existing capabilities over needless custom code, validate Gutenberg-sensitive edits, and gate consequential publication.
 ---
 
 # WP Native Builder
@@ -14,7 +14,7 @@ Read each matching direct reference **once**, when its trigger applies; several 
 | Trigger | Reference |
 |---|---|
 | New site, substantive redesign, multi-surface project, durable decisions or project documentation | [project-workflow.md](references/project-workflow.md) |
-| Durable project records or cross-chat recovery matter (Workspace or authorized repository/folder) | [workspace-memory.md](references/workspace-memory.md) |
+| Durable project records or cross-chat recovery matter, including a request to move ongoing WordPress work to a new chat (“this chat is getting long”) | [workspace-memory.md](references/workspace-memory.md) |
 | Non-obvious owner/mechanism, reused/shared effects (forms, CSS/JS, hooks, templates), plugin/theme/builder/data, custom development or dependency choice | [implementation-decisions.md](references/implementation-decisions.md) |
 | Gutenberg blocks, Patterns, serialized `post_content`, or invalid blocks | [gutenberg-safety.md](references/gutenberg-safety.md) |
 | Substantial UI design/redesign, visual reference, fidelity, responsive/RTL/accessibility judgment | [design-conventions.md](references/design-conventions.md) |
