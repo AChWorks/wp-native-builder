@@ -34,18 +34,18 @@ The Skill is not a CMS, page builder, connector architecture, or general project
 11. **Optional interface-specialist composition.** WP Native Builder remains fully useful standalone. Consultation occurs only for materially unresolved interface judgment or an explicit user request; it is never triggered merely by user-facing work or by routine render/review. A still-valid interface packet is reused regardless of which Skill initiated the composed flow, while WP Native Builder retains WordPress mechanism/lifecycle/publication authority.
 12. **Pre-user self-review.** Static review always applies; rendered/editor/parser/live checks are additive when relevant capabilities exist. Never claim evidence that was not actually obtained.
 13. **Readable naming and ownership.** Prefer English ASCII `lowercase-kebab-case` for new slugs, with safe unique prefixes; preserve existing URLs unless a deliberate migration handles links/SEO/redirects. Make edit ownership discoverable.
-14. **Low-friction safety.** Safe reversible reads/edits/drafts/previews/validation proceed without repetitive confirmation; genuine consequential actions still require valid authorization.
+14. **Low-friction safety.** Proceed with safe preparation and authorized reversible work. Check required approvals before the action produces the effect, including when saving a draft changes shared live state.
 15. **Progressive loading.** `SKILL.md` remains a compact control plane and detailed domain rules stay in shallow direct references.
 16. **Durable continuity only when persistence exists.** Persistent Workspace or another user-supplied durable project location may provide cross-chat continuity; manual mode must never pretend persistence occurred.
 17. **Live state owns live questions.** Stored project context never proves a current WordPress object/configuration is unchanged.
 18. **Bounded transient-failure recovery.** One plausible timeout/unavailable transport failure is not enough to declare a logical capability permanently unavailable; blind retry loops are forbidden.
 19. **No duplicate truth owners.** One canonical owner should exist for each durable kind of project truth; derived documents specialize rather than mirror each other.
-20. **Transport independence and target integrity.** The Skill must not require or hard-code a specific plugin, connector, MCP server, gateway, tool name, or one-App-per-site topology. Discover compatible capabilities from current runtime behavior/schema. On a multi-site transport, never infer a site from last-used/conversational context: require an unambiguous current target or an authoritative task/project binding, otherwise ask the user which site before any site-scoped capability is used; keep the resolved target explicit throughout execution.
+20. **Transport independence and target integrity.** Discover supported capabilities from current runtime behavior without requiring a particular connector or topology. Bind the exact site/environment before site-scoped operations. Confirm the binding when switching execution routes and match the object before editing.
 
 21. **Pragmatic plugin-vs-code choice.** Compare supported native, installed, maintained-plugin and custom paths on fitness, quality and lifecycle cost; never presume slightly faster custom code beats a credible plugin.
 22. **Navigable source-owned documentation.** Durable project facts belong in one linked canonical document/task owner, with relevant provenance/freshness and selective recovery. Project Brief uniqueness is per identified project, not per site; equal document names/keys do not establish cross-project identity. Optional index only if discovery needs it.
 23. **New Bridge-created plugin standard.** For a new bespoke plugin authored through the authorized Bridge workflow, use English translation-ready source, slug-matched text domain, unique namespace, `Author: ACh` and `Author URI: https://ach.li/`. This imposes no authorship rule or modification on existing/unrelated plugins.
-24. **Change isolation.** Bind exact site/object/instance; identify local/reused/global scope, dependencies and protected non-target consumers. Shared forms, CSS/JS, templates, options, hooks or data do not imply authorization to change other surfaces. Prefer scoped edits; for shared/global changes map actual consumers, inspect impact and available rollback route, verify target and representative at-risk unaffected consumers **before consequential publication when a safe test path exists, and after application**. Document lasting coupling only in the existing owning artifact.
+24. **Change isolation.** Bind exact site/object/instance and protect out-of-scope consumers of shared owners. For material shared/global changes, verify the target and representative at-risk consumers before the effect when a safe test path exists, and after application. The implementation reference owns the impact, verification and rollback procedure.
 
 **Fresh-chat independence.** With an authorized durable project source (Workspace or supplied repository/folder), a future session recovers from exact project/site identity, governing docs and its active task—including scope, acceptance, blocker, approval/review, evidence and next action—not old chats or assistant Memory. On request, help the user switch chats with a compact prompt grounded in those sources, carrying only essential gaps. Without such a source, do not promise durable recovery. Task meaning lives in project workflow; storage and transfer procedures live in `workspace-memory.md`.
 
@@ -114,7 +114,7 @@ Custom code is placed at the narrowest owner matching its scope/lifecycle. Never
 
 ## 6. Gutenberg, design, and pre-user review
 
-Gutenberg block markup must be treated as a serialization contract. Prefer block-aware/native writes. When raw serialization is unavoidable, preserve delimiter/nesting/current block structure, avoid unrelated reserialization, use current identity for overwrite-sensitive writes, and perform every meaningful available parse/serialize/editor/re-read check before claiming validation.
+Gutenberg block markup is a serialization contract. Prefer block-aware/native writes. When raw serialization is unavoidable, preserve unaffected markup and concurrent edits. Match claims to the available structural, registered-block/editor, rendered and stored-state evidence.
 
 Material UI work must establish coherent hierarchy and design direction, respect existing visual language unless redesign is explicit, and apply responsive/RTL/accessibility/performance/maintainability judgment proportionally.
 
@@ -129,13 +129,11 @@ Static review never substitutes for rendered evidence, and lack of a renderer/va
 
 ### Manual
 
-Without connected capabilities, provide exact stack-aware implementation guidance/output. Work requiring a Project Brief still establishes the same Project Brief context; a user-supplied durable location may provide cross-chat continuity, otherwise persistence is not guaranteed.
+Provide exact stack-aware guidance/output for steps lacking safe execution capabilities. Work requiring a Project Brief still establishes the same project context. Availability of durable project storage is independent of WordPress execution access.
 
 ### Connected
 
-Connected execution must discover capabilities by documented behavior/schema rather than product or tool name, inspect only decision-relevant current architecture/targets/capabilities, choose mechanism before transport, and preserve exact target-site integrity. On a multi-site transport, fleet-level discovery may identify candidate site identities, but no site-scoped capability may be used until one target is unambiguously supplied by the current user instruction or authoritative active task/project context; otherwise ask the user which site. Keep the resolved target explicit, prefer narrow reversible/draft/preview mutations during iteration, guard overwrite-sensitive writes with current identity when supported, re-read stale/ambiguous state before retry, and verify resulting state when practical.
-
-Capability/permission never proves user approval or successful execution.
+Use a supported, authorized route for the bound WordPress target when available. Favor focused, reversible changes and preserve concurrent work. Base retries on current evidence and verify writes. See `Connected, manual and multi-site execution` in the main Skill.
 
 ### Durable project state and Workspace
 
@@ -168,9 +166,7 @@ Do not add lifecycle states merely to restate intent already owned by task goal/
 
 ## 9. Approval and safety boundaries
 
-Safe reads, preparation, drafts/previews, validation, and non-consequential reversible edits may proceed within scope. Consequential actions include actual live publication or material shared/global, security/permission, customer/order/financial, data-integrity, destructive, difficult-to-reverse, or comparable effects.
-
-A current explicit instruction may authorize the exact consequential action/target. Do not ask again when target/scope/material effect remain unchanged. Generic positive feedback does not imply publication unless an established review condition clearly makes approval of the shown result the publish trigger.
+Preparing a design proposal and implementing an approved design are separate work. Apply any required user approval for implementing new user-visible UI/UX even in a draft. The main Skill's `Authorization and safety` section governs consequential effects and reuse of approval for the current target and approved effect.
 
 Custom PHP/plugin work follows WordPress input validation, sanitization, output escaping, capability checks, nonce/authorization separation, REST `permission_callback`, prepared-query/API conventions, secret handling, and translation-ready user-facing strings.
 

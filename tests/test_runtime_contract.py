@@ -56,11 +56,11 @@ class RuntimeContractTests(unittest.TestCase):
         self.assert_rejected("never fabricate")
 
     def test_site_scope_drift_guard_required(self) -> None:
-        self.mutate("SKILL.md", find="re-check the binding", replace="use the old binding")
+        self.mutate("SKILL.md", find="recheck the binding", replace="use the old binding")
         self.assert_rejected("rebind after")
 
     def test_general_change_boundary_required(self) -> None:
-        self.mutate("SKILL.md", find="A change to one page, header, component or form must not silently affect others.", replace="")
+        self.mutate("SKILL.md", find="protect out-of-scope consumers", replace="ignore out-of-scope consumers")
         self.assert_rejected("change isolation")
 
     def test_representative_non_target_verification_required(self) -> None:
@@ -150,9 +150,13 @@ class RuntimeContractTests(unittest.TestCase):
         self.mutate("references/implementation-decisions.md", find="Bridge workflow creates a new purpose-built plugin", replace="any installed plugin exists")
         self.assert_rejected("Bridge author applies only to new plugin")
 
-    def test_shared_change_checked_pre_publish(self) -> None:
-        self.mutate("references/implementation-decisions.md", find="before consequential shared/global publication", replace="only after publication")
-        self.assert_rejected("prepublish shared surface verification")
+    def test_shared_change_checked_before_effect(self) -> None:
+        self.mutate("references/implementation-decisions.md", find="before a consequential shared/global effect", replace="only after publication")
+        self.assert_rejected("pre-effect shared surface verification")
+
+    def test_approval_precedes_effect(self) -> None:
+        self.mutate("SKILL.md", find="before the first action with that effect", replace="when the page is published")
+        self.assert_rejected("effect-based approval before mutation")
 
     def test_bounded_workspace_index_not_complete(self) -> None:
         self.mutate("references/workspace-memory.md", find="avoid unbounded full-content lists", replace="load all full documents by default")

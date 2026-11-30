@@ -1,7 +1,5 @@
 # Interface Direction and WordPress Visual Quality
 
-Load when substantial design, redesign, visual fidelity, responsive/RTL/accessibility decisions or a meaningful visual review affects implementation. For small settled UI edits, preserve the design system and stay on the fast path.
-
 ## Decision ownership: composed or standalone
 
 Use a **current** Product Interface Designer packet within its latitude for the bounded interface decision; WP Native Builder owns mechanism, implementation, lifecycle and publication. Treat the packet as derived design input under accepted site/project truth, not a second permanent authority or copied document. Escalate only platform constraints that materially block the accepted UX.

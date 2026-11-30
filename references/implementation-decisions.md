@@ -1,7 +1,5 @@
 # WordPress Ownership, Dependencies, Naming and Custom Code
 
-Load when ownership/mechanism, a shared/global surface, plugin/theme/builder, data model, new dependency or custom code matters. Resolve **what owns behavior** before choosing a connector or emitting markup.
-
 ## 1. Inspect only relevant architecture
 
 Discover current classic/hybrid/block theme, editor/builder, installed capabilities and exact target ownership (local, global, reusable, data, form/commerce or lifecycle). Save recurring architecture in `Site Architecture Profile`; avoid unrelated inventory or stack-forcing.
@@ -41,7 +39,7 @@ For any edit establish the **exact site/target and allowed change**, classify it
 1. **Find the real owner:** page/template/block/form instance and ID, supported plugin setting, CSS/JS selector, PHP hook, option, API or data model. Inspect only relevant consumers/dependencies: Synced Patterns, shared headers/navigation/templates and forms, theme tokens, broad selectors/events, plugin-wide options, hooks and data users.
 2. **Isolate first:** prefer instance-specific form settings, page/component-prefixed selectors, registered block styles and conditional hooks keyed to actual target IDs/context. Avoid broad CSS selectors, global handlers or plugin-wide configuration for a local request. Don't duplicate or fork healthy shared code needlessly; preserve deliberate reuse.
 3. **For genuine shared/global changes:** enumerate consumers and their expected effects, distinguish intended from forbidden impact, check whether expanded scope needs approval, and capture current identity plus practical revision/rollback route **before** mutation when available. If an isolated change is impossible, surface the actual coupling/trade-off rather than silently changing extra surfaces.
-4. **Verify before/after as applicable:** before consequential shared/global publication, check the target and **representative at-risk non-target consumers** in a safe available draft/staging preview; after the actual edit, verify the applied result (affected pages, headers/navigation, reusable components, forms or data/API callers as relevant); check responsive/locale/cache variants only where meaningful. Repair/roll back unintended changes; never claim that untouched consumers were verified without evidence.
+4. **Verify before/after as applicable:** before a consequential shared/global effect, check the target and **representative at-risk non-target consumers** in a safe available draft/staging preview. Use isolation if saving from an editor would already affect live consumers. After applying, verify affected pages, shared components, forms or callers, including responsive/locale/cache variants where material. Repair or roll back unintended changes while preserving intervening work. Never claim a consumer was verified without evidence.
 5. **Document only lasting coupling:** in the nearest `Site Architecture Profile` or active task, record real owner, intended shared consumers, protected targets, choice/rollback/verification evidence. Do not create a separate worklog for each edit.
 
 ## 4. Existing-site impact and code placement
