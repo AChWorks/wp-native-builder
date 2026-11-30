@@ -26,7 +26,9 @@ Discover current classic/hybrid/block theme, editor/builder, installed capabilit
 
 Before choosing Custom HTML, CSS/JS, a snippet or a new dependency, check the active owner's supported controls and placement options relevant to the change. Use those controls when they meet the accepted result and scope maintainably. If a gap remains, identify the unmet requirement and extend only that part with the smallest maintainable mechanism. Choose a focused extension for specialized lifecycle, data or permission needs.
 
-Compare fit/quality, WordPress/PHP/theme/builder compatibility, material security history, maintenance/support, licensing/cost, updates, performance, accessibility/editability, data export/ownership and uninstall/reversibility. Deepen the review only for relevant risk (e.g. customer-data plugins). **A maintained suitable plugin can beat slightly faster custom code**; a native setting may beat both. Offer alternatives only for real trade-offs; verify version-sensitive claims.
+For a material choice, discover viable routes from the active stack and relevant supported alternatives. Verify uncertain capabilities with site evidence, authoritative docs or a small safe test when it can settle the choice. Compare only material differences: outcome and scope, compatibility, security history/privacy, licensing and lifecycle cost, maintenance, performance, accessibility/editability, data export/ownership or reversibility. A maintained suitable plugin can beat slightly faster custom code.
+
+Choose directly when evidence and accepted priorities resolve the choice, or when the choice is routine and reversible. If a material decision remains unresolved after those checks and user input is needed, explain the blocker or the viable options and their practical trade-offs. Recommend a route where supported and ask the specific question that resolves the choice. Continue authorized work independent of that decision.
 
 Recommendations do not authorize plugin/theme **installation, activation, purchases, external-vendor commitments** or consequential global changes. Follow `SKILL.md` for authorization and execution routes.
 

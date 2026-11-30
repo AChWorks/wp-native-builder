@@ -15,7 +15,7 @@ Read each applicable direct reference **once**, when its guidance can affect the
 |---|---|
 | New site, substantive redesign, multi-surface project, durable decisions or project documentation | [project-workflow.md](references/project-workflow.md) |
 | Durable project records or cross-chat recovery matter, including a request to move ongoing WordPress work to a new chat (“this chat is getting long”) | [workspace-memory.md](references/workspace-memory.md) |
-| Unclear WordPress owner/mechanism, shared effects, custom markup/code or dependency choice | [implementation-decisions.md](references/implementation-decisions.md) |
+| Unclear WordPress owner/mechanism, material implementation choice, shared effects, custom markup/code or dependency choice | [implementation-decisions.md](references/implementation-decisions.md) |
 | Raw block markup (including `post_content`), invalid blocks, or material block structure, serialization or version-specific behavior | [gutenberg-safety.md](references/gutenberg-safety.md) |
 | Substantial UI design/redesign, visual reference, fidelity, responsive/RTL/accessibility judgment | [design-conventions.md](references/design-conventions.md) |
 
@@ -41,7 +41,7 @@ Apply stages proportionally; continue safe executable work. **Mechanism** owns b
 
 Preserve suitable current theme/builder/blocks/plugins, forms, data ownership and design language. **No named theme, plugin, builder, icon set or permalink scheme is required.** Choose based on the actual project; never migrate an existing site to match examples.
 
-Use the [mechanism decision](references/implementation-decisions.md) before adding custom markup, styling, snippets or dependencies.
+Use the [mechanism decision](references/implementation-decisions.md) for material choices between implementation routes and before adding custom markup, styling, snippets or dependencies.
 
 ## Connected, manual and multi-site execution
 

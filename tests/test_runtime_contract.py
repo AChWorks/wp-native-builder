@@ -67,6 +67,10 @@ class RuntimeContractTests(unittest.TestCase):
         self.mutate("references/implementation-decisions.md", find="check the active owner's supported controls and placement options", replace="choose any available custom code tool")
         self.assert_rejected("custom presentation requires a real capability gap")
 
+    def test_material_mechanism_choice_can_go_to_user(self) -> None:
+        self.mutate("references/implementation-decisions.md", find="ask the specific question that resolves the choice", replace="choose a route on the user's behalf")
+        self.assert_rejected("material mechanism decisions use evidence and targeted consultation")
+
     def test_representative_non_target_verification_required(self) -> None:
         self.mutate("references/implementation-decisions.md", find="representative at-risk non-target consumers", replace="other consumers")
         self.assert_rejected("verify representative")

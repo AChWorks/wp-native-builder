@@ -106,6 +106,7 @@ def validate(root: Path, *, quiet: bool = False) -> int:
     contains("english slug is preference, not SEO law", impl, "maintainer naming default", "not a universal SEO rule", "Google requires English URLs")
     contains("plugin-vs-code economics", impl, "plugin can beat", "custom code", "licensing")
     contains("custom presentation requires a real capability gap", impl, "check the active owner's supported controls and placement options", "identify the unmet requirement", "extend only that part")
+    contains("material mechanism decisions use evidence and targeted consultation", impl, "discover viable routes", "small safe test", "Choose directly when evidence and accepted priorities resolve the choice", "user input is needed", "practical trade-offs", "ask the specific question")
     contains("install activation permission", impl, "installation", "activation", "external-vendor commitments")
     contains("scope classification and protected consumers", impl, "local, reused/shared or global", "protected non-targets")
     contains("Synced Pattern update semantics", impl, "Unsynced Pattern", "Synced Pattern for deliberately shared structure/changes")
