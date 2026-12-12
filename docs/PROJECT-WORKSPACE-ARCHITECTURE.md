@@ -23,7 +23,7 @@ It must:
 
 | Layer | Owns |
 |---|---|
-| **WP Native Builder Skill** | project semantics, source authority, intake/readiness, WordPress mechanism selection, approval and review workflow/state behavior; active specialist interface judgment remains outside this layer |
+| **WP Native Builder Skill** | standalone project semantics and intake/readiness, assigned WordPress mechanism selection and verification; reuse established project/task owners and active specialist decisions in composed work |
 | **Project Brief** | accepted durable project-level purpose, audience, scope/non-goals, constraints, success criteria |
 | **Derived domain documents** | specialized durable architecture/design/IA/content-data context, in the selected authorized store |
 | **Durable tasks** | unresolved outcome/acceptance, target, dependency/blocker, review/delivery gate, evidence and next action |
@@ -41,11 +41,11 @@ When WP Native Builder creates singleton project documents, the default canonica
 - `Design Direction`
 - `Content/Data Model`
 
-An existing equivalent document **for the same bound project** outranks naming preference. Project Brief is singleton per project, not per WordPress site: equal names or keys alone do not establish equivalence across independent projects sharing a site. Shared site-level architecture documents are reused only when that ownership is established. Do not create a second copy merely to normalize a title.
+An existing equivalent document **for the same bound project** outranks naming preference; an accepted project specification and assigned Issue can remain the owners without separate Workspace records. Project Brief is singleton per project, not per WordPress site: equal names or keys alone do not establish equivalence across independent projects sharing a site. Shared site-level architecture documents are reused only when that ownership is established. Do not create a second copy merely to normalize a title.
 
 ### Source-owned document graph
 
-For substantial work, establish only the domains that repay persistence: Brief = purpose/scope; Architecture Profile = actual site and code ownership; Information Architecture = hierarchy/navigation/URLs; Design Direction = accepted reusable interface rules; Content/Data Model = CPT/taxonomy/fields. Additional scoped decisions or recovery notes must own distinct long-lived content. Each relevant document records scope, accepted decisions separate from proposals, exact site/surface and edit owner, intended shared consumers and protected non-targets when non-obvious, dependencies/links and evidence/verification freshness when stale-sensitive. Tasks link to the nearest governing docs and concrete WordPress target. Use one optional Project Map/index only if navigation is otherwise difficult; it links owners and does not duplicate live data, task progress or other documents.
+For substantial work, establish only the domains that repay persistence: Brief = purpose/scope; Architecture Profile = actual site and code ownership; Information Architecture = hierarchy/navigation/URLs; Design Direction = accepted reusable interface rules; Content/Data Model = CPT/taxonomy/fields. Additional scoped decisions or recovery notes must own distinct long-lived content. Each relevant document records scope, accepted decisions separate from proposals, exact site/surface and edit owner, intended shared consumers and protected non-targets when non-obvious, dependencies/links and evidence/verification freshness when stale-sensitive. Tasks link to the nearest governing docs and concrete WordPress target, including the actual unfinished artifact or reviewable revision when needed for continuity. Use one optional Project Map/index only if navigation is otherwise difficult; it links owners and does not duplicate live data, task progress or other documents.
 
 ### Duplicate-safe creation
 
@@ -65,7 +65,7 @@ After Project Brief readiness it remains discoverable but is not automatically l
 
 ## 5. Durable tasks and project recovery identity
 
-Tasks are useful for substantive unfinished outcomes, acceptance, dependencies, review or delivery—not every small edit. The existing Workspace Task, GitHub Issue/file or another durable project record can be the sole owner. The exact task fields and **three independent state dimensions** are defined in [MASTER-SPEC.md](../MASTER-SPEC.md) and `references/project-workflow.md`; do not maintain a second enum or status procedure here.
+Tasks are useful for substantive unfinished outcomes, acceptance, dependencies, review or delivery—not every small edit. The existing Workspace Task, GitHub Issue/file or another durable project record can be the sole owner. The WordPress-owned task fields and **three independent state dimensions** are defined in [MASTER-SPEC.md](../MASTER-SPEC.md) and `references/project-workflow.md`; when another project owner is established, reuse its actual state contract rather than adding a second enum or status procedure.
 
 Identity is **project + site + target**, not just the last-used site or a document title. A site-wide summary may mix projects, tasks and historical focus. An incomplete/truncated index cannot prove absence; site-private storage is not automatically project-private. Count/readback checks, access grants, storage field limits and actual project bindings must be verified against the exposed implementation.
 

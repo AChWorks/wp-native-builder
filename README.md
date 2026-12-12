@@ -6,12 +6,12 @@ It is **vendor-neutral and WordPress-native-first**: use the site's current Core
 
 ## What it does
 
-- Plan substantial work from **one Project Brief per distinct project**, asking novices only material questions; keep small changes fast
+- Plan substantial work from **one accepted project specification/Brief per distinct project**, asking novices only material questions; keep small changes fast
 - Respect actual WordPress ownership, supported APIs and the site's established theme, builder, plugin and data model—without fixed vendor presets
 - Protect unrelated pages, headers, components, forms and data when shared templates, selectors, hooks or Patterns are edited
-- Treat Gutenberg as a structured editor, review layout/RTL/accessibility and never claim unavailable validation
+- Build maintainable, editable Gutenberg sections, use appropriate WooCommerce templates and scoped styles, and verify editor/layout/RTL/accessibility when capabilities permit
 - Resume multi-step work from authorized Workspace/repository/folder records rather than prior chat
-- Consult Product Interface Designer only for material unresolved interface judgment, retaining WordPress execution and publication authority
+- Work independently or within an established project; reuse its scope and records without repeating intake, and consult compatible specialists only when materially useful or explicitly requested
 - Require the applicable authorization for real consequential changes, not repetitive confirmation for routine reversible work
 
 A **new bespoke plugin authored through Bridge** receives `Author: ACh` and `Author URI: https://ach.li/`; this convention does not modify metadata or files of other installed plugins.
@@ -59,7 +59,7 @@ The [runtime architecture](docs/architecture.md) owns the rule map; runtime refe
 
 ## Project Brief and canonical artifacts
 
-Substantial work uses **one Brief per distinct project, not one per WordPress site**. Create only useful distinct domain documents (Site Architecture Profile, Information Architecture, Design Direction, Content/Data Model); reuse existing equivalents. Link accepted decisions and active tasks without copying site inventories or conversation history. Do not repeatedly reopen a settled Brief for bounded work.
+Substantial work uses **one Brief or equivalent accepted specification per distinct project, not one per WordPress site**. Reuse an established project's records and task model; create distinct domain records only when useful (e.g. Site Architecture Profile, Information Architecture, Design Direction, Content/Data Model). Link accepted decisions and active tasks without copying site inventories or conversation history. Do not repeatedly reopen a settled Brief for bounded work.
 
 See the [canonical product specification](MASTER-SPEC.md) and [durable-state architecture](docs/PROJECT-WORKSPACE-ARCHITECTURE.md) for their separate authorities.
 
