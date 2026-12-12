@@ -46,7 +46,7 @@ For substantive docs record as relevant: **scope, accepted facts vs delegated/in
 
 ## 3. Task semantics and proportional execution
 
-Reuse the established assigned Issue/task and its state contract. Create a task only when acceptance, dependency, delivery/review state or future continuation needs a distinct owner; not per block, trivial edit or chat. Give it a purpose/surface/outcome title. For fresh-chat continuation retain **only applicable**: explicit durable project/site identity (a site may host several projects); outcome/acceptance; exact target and protected non-targets; governing doc/live-object links and revision evidence; dependency/blocker; Progress/Review/Delivery; required approval; last verified evidence and **next safe action**.
+Reuse the established assigned Issue/task and its state contract. Create a task only when acceptance, dependency, delivery/review state or future continuation needs a distinct owner; not per block, trivial edit or chat. Give it a purpose/surface/outcome title. Retain or link **only applicable** recovery facts: durable project/site identity; outcome/acceptance; exact target and protected non-targets; governing doc/live-object links, actual draft/preview or unfinished artifact and revision; remaining acceptance work and completed work not recoverable elsewhere; dependencies/blockers; progress/review/delivery and required approval; last verified evidence and **next safe action**.
 
 When WP Native Builder owns the task model, use the following semantics; otherwise map evidence to the established owner's actual contract without adding parallel states.
 
@@ -63,7 +63,5 @@ After brief readiness, choose enough architecture and a coherent high-value slic
 ## 4. Recovery, continuity and completion
 
 Use [workspace-memory.md](workspace-memory.md) for discovery, progressive recovery, duplicate-safe creation and guarded writes. It owns the recovery procedure for Workspace and user-supplied durable project records.
-
-After meaningful progress, use the storage procedure for changed task recovery facts or return them to the established owner.
 
 For full-site launch, verify only applicable end-to-end concerns (navigation/content, key flows/forms, links/assets, accessibility/RTL/responsive, indexing-facing setup, material performance, publication and live evidence); task completion alone does not prove launch. After delivery leave durable decisions and genuine open work discoverable, not a history dump.

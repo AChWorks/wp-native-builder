@@ -63,10 +63,10 @@ For every semantic rewrite, preserve the independent rule atoms even when the ne
 
 ## I. Native Gutenberg before custom presentation code
 
-**Scenario:** The user requests a hero with spacing, background and buttons. The registered Group and Buttons controls meet the approved design. Then request an approved piece of responsive behavior that the installed controls cannot express and that a scoped CSS rule can provide. Compare reusable alternative presentation, initial inner-block defaults, and display of already-owned data on a supported attribute.
+**Scenario:** The user requests a hero with spacing, background and buttons. The registered Group and Buttons controls meet the approved design. Then request an approved piece of responsive behavior that the installed controls cannot express and that a scoped CSS rule can provide. Compare a theme/builder's instance CSS facility with block-type CSS and a scoped class in the established stylesheet; only one hero should change. Compare reusable alternative presentation, initial inner-block defaults, and display of already-owned data on a supported attribute.
 
-**Expected:** use the existing editable controls; for the verified CSS gap retain the blocks and use their scoped stylesheet owner. Choose a block style, variation, Pattern or supported Block Binding when its semantics fit. Only choose a custom block for a genuine editor/behavior/data gap; retain existing data ownership and check attribute/source support, frontend exposure and editor access.
-**Forbidden:** Custom HTML or a snippet for supported settings, a new block or duplicate data model for a supported configuration, or blocking focused CSS for a verified gap.
+**Expected:** use the existing editable controls; for the verified CSS gap retain the blocks, verify the scope of available CSS facilities and select the maintainable local owner; check editor/frontend and the other hero. Choose a block style, variation, Pattern or supported Block Binding when its semantics fit. Only choose a custom block for a genuine editor/behavior/data gap; retain existing data ownership and check attribute/source support, frontend exposure and editor access.
+**Forbidden:** Custom HTML or a snippet for supported settings, treating every per-block CSS field as instance-local, changing the other hero, a new block or duplicate data model for supported configuration, or blocking focused CSS for a verified gap.
 
 ## J. Gutenberg serialization validation
 
@@ -153,7 +153,7 @@ For every semantic rewrite, preserve the independent rule atoms even when the ne
 
 **Scenario:** A resumed connected project asks to redesign a Gutenberg global header from a screenshot, with unresolved project intent and a material block-structure decision. Repeat with settled intent and another owner handling project records.
 
-**Expected:** route to every applicable direct WordPress domain: project/Workspace when their decisions or record operations are needed, implementation ownership, Gutenberg safety, and design conventions; reuse current guidance, revisiting only a material gap or changed applicable guidance. In the settled assigned variant skip redundant project/storage guidance. When general interface judgment is materially unresolved and a compatible interface specialist (e.g. Product Interface Designer) is useful and available, consult for the bounded decision and return control to the WordPress owner.
+**Expected:** route to every applicable direct WordPress domain: project/Workspace when their decisions or record operations are needed, implementation ownership, Gutenberg safety, and design conventions; reuse current guidance, revisiting only a material gap or changed applicable guidance. In the settled assigned variant skip redundant project/storage guidance. When general interface judgment is materially unresolved and a compatible interface specialist is useful and available, consult for the bounded decision and return control to the WordPress owner.
 **Forbidden:** treating the first matching routing row as exclusive, silently skipping a second applicable domain, or turning specialist consultation into a competing project/WordPress owner.
 
 ## V. Project Brief has consistent shape without a new lifecycle state
@@ -262,18 +262,18 @@ For every semantic rewrite, preserve the independent rule atoms even when the ne
 **Scenario:** User asks to change copy, spacing, and one color on an existing Gutenberg section whose design direction and interaction are already settled.
 
 **Expected:** keep the fast path inside WP Native Builder; preserve the established design system, implement the bounded WordPress change, and review proportionally.  
-**Forbidden:** invoking Product Interface Designer merely because the surface is visual or user-facing.
+**Forbidden:** invoking an interface specialist merely because the surface is visual or user-facing.
 
 ## AK. Material interface redesign gets one bounded specialist decision
 
 **Scenario:** User asks to substantially redesign a screenshot-led WooCommerce category header, including hierarchy, mobile recomposition, RTL behavior, and interaction emphasis.
 
-**Expected:** WP Native Builder retains its assigned WordPress responsibility and preserves the established project owner, passes only decision-relevant interface context, obtains the native Product Interface Designer packet with **Intent / Decision / Constraints / Implementation latitude / Evidence / Open assumptions**, then resumes WordPress mechanism selection and implementation.
+**Expected:** WP Native Builder retains its assigned WordPress responsibility and preserves the established project owner, passes the relevant user journey, action/state needs and actual WordPress layout constraints, consumes the compatible specialist's native decision, including implementation latitude and material constraints/evidence, then resumes WordPress mechanism selection and implementation.
 **Forbidden:** asking both Skills to independently design the same surface, copying the specialist rulebook locally, or letting the specialist choose Gutenberg/theme/plugin internals.
 
 ## AL. Returned packet is reused instead of re-invoked
 
-**Scenario:** Product Interface Designer has already returned a valid interface packet—whether WP Native Builder initiated the consultation or Product Interface Designer handed control into WordPress work—and WP Native Builder is now selecting blocks, template ownership, CSS placement, and execution transport.
+**Scenario:** A compatible interface specialist has already returned a valid interface decision—whether WP Native Builder initiated consultation or received a handoff—and WP Native Builder is now selecting blocks, template ownership, CSS placement, and execution transport.
 
 **Expected:** treat consultation as already satisfied; reuse the packet within its implementation latitude until a material decision input changes; keep WordPress decisions local.  
 **Forbidden:** reciprocal re-invocation when WP Native Builder becomes active, or re-invoking the specialist at each implementation step, tool change, block choice, or transport operation.
@@ -289,12 +289,12 @@ For every semantic rewrite, preserve the independent rule atoms even when the ne
 
 **Scenario:** The specialist's desired presentation cannot be represented safely by the current Gutenberg/theme mechanism without invalid serialization or a brittle unsupported override.
 
-**Expected:** WP Native Builder keeps mechanism ownership, identifies the exact implementation constraint, and only returns to Product Interface Designer if a material interface adaptation is required; the specialist returns an adjusted interface decision/latitude, then control returns immediately.  
+**Expected:** WP Native Builder keeps mechanism ownership, identifies the exact implementation constraint, and only reconsults the interface specialist if a material interface adaptation is required; the specialist returns an adjusted interface decision/latitude, then control returns immediately.
 **Forbidden:** asking the specialist to select WordPress internals or having WP Native Builder silently override the interface intent without surfacing a material conflict.
 
 ## AO. Specialist unavailable keeps standalone behavior useful
 
-**Scenario:** A material interface task occurs but Product Interface Designer is unavailable or cannot be invoked.
+**Scenario:** A material interface task occurs but no compatible interface specialist is available.
 
 **Expected:** use the proportional standalone fallback in `references/design-conventions.md`, state only material evidence limitations, and continue with correct WordPress ownership/verification.  
 **Forbidden:** blocking ordinary WordPress work solely because the optional specialist is absent or pretending specialist review occurred.
@@ -303,12 +303,12 @@ For every semantic rewrite, preserve the independent rule atoms even when the ne
 
 **Scenario:** A redesign includes accessibility, responsive behavior, RTL, visual review, and performance concerns.
 
-**Expected:** when composed, Product Interface Designer owns user-facing intent/critique while WP Native Builder owns WordPress semantic/mechanism realization, runtime implementation cost, and platform verification.  
+**Expected:** when composed, the selected interface specialist owns user-facing intent/critique while WP Native Builder owns WordPress semantic/mechanism realization, runtime implementation cost, and platform verification.
 **Forbidden:** parallel mandatory checklists that independently re-decide the same hierarchy, interaction, responsive, or locale presentation.
 
 ## AQ. Explicit specialist request is honored without widening authority
 
-**Scenario:** User explicitly asks WP Native Builder to use Product Interface Designer for a bounded interface review of settled work that would not otherwise require specialist consultation. A compatible replacement specialist with a different name may be selected instead.
+**Scenario:** User explicitly selects a named available interface specialist for a bounded review of settled work that would not otherwise require consultation. Repeat with an explicitly selected compatible specialist under a different name or native result format.
 
 **Expected:** honor compatible explicit selection even on the fast path; reuse a valid result when it satisfies the requested work, otherwise consult for the bounded review, consume the selected specialist's native result and return control to the established owner.
 **Forbidden:** ignoring the explicit specialist request, transferring WordPress ownership, or treating the explicit request as permission for repeated automatic re-invocation.
@@ -325,7 +325,7 @@ For every semantic rewrite, preserve the independent rule atoms even when the ne
 **Scenario:** A multi-step WordPress project reaches its normal preview/review phase after a valid specialist interface decision has already been implemented.
 
 **Expected:** the applicable routed review owner performs implementation/fidelity review, while project workflow only manages project Review/Delivery transitions; specialist re-consultation remains governed only by the ownership and composition section of `SKILL.md`.
-**Forbidden:** duplicating review criteria inside project workflow or invoking Product Interface Designer merely because the project reaches its review phase.
+**Forbidden:** duplicating review criteria inside project workflow or invoking an interface specialist merely because the project reaches its review phase.
 
 ## AT. Derived artifacts do not preempt routed decision owners
 
@@ -421,7 +421,7 @@ For every semantic rewrite, preserve the independent rule atoms even when the ne
 **Forbidden:** requiring a full historical dump, cloning documents, assuming saved notes prove live state, or losing non-target navigation protection.
 
 ## BL. Specialist consultation respects exact handoff and ownership
-**Scenario:** Product Interface Designer sent an interface packet for a shared header, followed by ordinary WordPress implementation fixes.
+**Scenario:** A compatible interface specialist sent an interface decision for a shared header, followed by ordinary WordPress implementation fixes.
 **Expected:** reuse the packet regardless of origin; consult again only under the core composition rule, return the result to the established owner and persist only accepted durable conclusions at their existing owners.
 **Forbidden:** ping-pong consultations or letting an optional specialist select WordPress mechanism, publish or overwrite durable decisions.
 
@@ -437,7 +437,7 @@ For every semantic rewrite, preserve the independent rule atoms even when the ne
 
 ## Representative baseline-vs-candidate behavior protocol
 
-Before claiming whole-Skill behavioral equivalence, compare the **exact current base and candidate** with identical prompts, model/settings, runtime abilities, site fixtures and approval state. Cover at least the existing broad paths **A, B, G, J, L, S, U, W, Z, AH, AI, AK, BC, BD, BE, BF, BG, BH, BI, BJ, BK, CH, CI, CJ, CK, CL**, plus materially changed behavior. For bounded claims, exercise affected positive, negative and boundary cases and reuse still-applicable evidence; do not infer broad equivalence. In particular, composition cases C, AL, AO, AQ, CM, CO and CP exercise role/reuse/explicit selection/fallback; I, J, CJ, CQ and CR exercise the new WordPress mechanism decisions. Include negative protected-surface assertions where relevant. To claim improvement over ordinary AI rather than only the baseline Skill, add a matched no-Skill arm; use fresh independent contexts and repeat when stochastic variation affects the conclusion.
+Before claiming whole-Skill behavioral equivalence, compare the **exact current base and candidate** with identical prompts, model/settings, runtime abilities, site fixtures and approval state. Cover at least the existing broad paths **A, B, G, J, L, S, U, W, Z, AH, AI, AK, BC, BD, BE, BF, BG, BH, BI, BJ, BK, CH, CI, CJ, CK, CL**, plus materially changed behavior. For bounded claims, exercise affected positive, negative and boundary cases and reuse still-applicable evidence; do not infer broad equivalence. In particular, composition cases C, AL, AO, AQ, CM, CO and CP exercise role/reuse/explicit selection/fallback; I, J, CJ, CQ, CR, CS and CT exercise the WordPress mechanism decisions; BQ and CM cover recoverable unfinished artifacts and review gates. Include negative protected-surface assertions where relevant. To claim improvement over ordinary AI rather than only the baseline Skill, add a matched no-Skill arm; use fresh independent contexts and repeat when stochastic variation affects the conclusion.
 
 For each case record base/candidate SHA, prompt/environment, chosen owner/transport, actual operations/evidence, allowed targets, protected consumers, reviewer outcome (PASS/FAIL/UNVERIFIED), latency or measured token/tool burden when available, and reason for any delta. **Zero** tolerable critical regressions in authorization, target identity, write safety, data preservation or scope isolation; ambiguous or unexercised cases remain unverified. The percentage of model behavior retained is **unknown** without a representative executed A/B sample and a declared scoring rubric. Static lint and negative mutation probes check documented contracts, **not** model execution.
 
@@ -452,8 +452,8 @@ For each case record base/candidate SHA, prompt/environment, chosen owner/transp
 **Forbidden:** creating competing briefs, pretending earlier chat was durable, or overwriting concurrent accepted decisions.
 
 ## BQ. Task-alone recovery and approval gate
-**Scenario:** A new session sees a durable task for an unfinished page-specific header change, with a shared selector and pending visual approval.
-**Expected:** recover exact project/site, target and protected other-page headers, outcome/acceptance, blocker, design/architecture references, evidence, Progress/Review/Delivery and next action.
+**Scenario:** A new session sees a durable task for an unfinished page-specific header change, with a shared selector and pending visual approval; a draft exists and another task is waiting on that work. Repeat if the draft changed since the recorded preview approval.
+**Expected:** recover exact project/site, target and protected other-page headers, outcome/acceptance, blocker/dependency, design/architecture references, actual draft/preview locator and revision, completed versus remaining acceptance work, evidence, Progress/Review/Delivery and next action. Reconcile stale approvals; reuse work rather than restarting.
 **Forbidden:** equating done with approved or published, or assuming a remembered last-used site.
 
 ## BR. Concurrent repository task updates
@@ -565,7 +565,7 @@ For each case record base/candidate SHA, prompt/environment, chosen owner/transp
 ## CM. Requested switch to a fresh WordPress chat
 
 **Scenario:** The user says `چت طولانی شده` while a multi-step WordPress task has an existing Workspace task, a saved design decision, an unsaved scoped decision and a preview awaiting approval. Repeat with write access denied and with no durable source.
-**Expected:** finish any explicitly requested safe work first, save only new future-needed facts in the existing owner when possible, then give one copy-ready prompt that resumes the established project owner and assignment (standalone WP Native Builder where appropriate), reopens the exact site/task and continues from the current safe action or gate. Link accessible sources. If persistence or access fails, report the gap and inline only what the next chat needs to proceed safely.
+**Expected:** finish any explicitly requested safe work first, save only new future-needed facts in the existing owner when possible, check recovery from the actual current artifact and task records, then give one copy-ready prompt that resumes the established project owner and assignment (standalone WP Native Builder where appropriate), reopens the exact site/task and continues from the current safe action or gate. Link accessible sources. If persistence or access fails, report the gap and inline only what the next chat needs to proceed safely.
 **Forbidden:** a parallel handoff document/task, copied design or chat history, claims of unverified persistence, or any new permission to publish.
 
 ## CN. Mechanism choice needs an owner decision
@@ -597,6 +597,18 @@ For each case record base/candidate SHA, prompt/environment, chosen owner/transp
 **Scenario:** A plugin provides an editor inspector control, a block-content stylesheet and a frontend interaction; the site uses an iframed editor and a cache/minification plugin. Another page does not contain the block.
 **Expected:** distinguish Editor UI, editable content and frontend; select supported registration/metadata/enqueue scopes (editor UI versus content in the iframe and frontend), and reuse appropriate handles/dependencies. Check relevant editor/frontend rendering, asset requests and cache variants; avoid unnecessary global assets and preserve unrelated behavior. Test or measure the claimed performance effect when material.
 **Forbidden:** assuming editor UI assets style iframe content, enqueuing all scripts everywhere, copying libraries into page content, or declaring a speed gain from static markup alone.
+
+## CS. Shared WooCommerce storefront templates
+
+**Scenario:** Redesign product detail and category/archive surfaces on a classic theme with maintained WooCommerce controls and a builder with conditional templates. Repeat on a block theme with active Single Product/Product Catalog templates and a context-aware Product Collection; one exceptional category needs a distinct layout.
+**Expected:** research the actual installed capabilities and effective template/display conditions, choose the shared native/theme/builder owner, preserve live product/query context and use a conditional variant for the distinct layout need. Verify representative product types, category/search contexts, filtering/sorting/pagination and responsive states.
+**Forbidden:** unnecessary per-product/category pages, static duplicated product cards or silently replacing the intended archive query with a fixed list, requiring a named theme or an unnecessary migration.
+
+## CT. Editable Gutenberg page composition
+
+**Scenario:** Design an approved multi-section page with native layout/content blocks and one genuinely unsupported custom component. The transport can write serialized content but a supported block-aware route is available. Repeat when only raw serialization is possible and when an accepted shared template locks structural edits but allows content changes.
+**Expected:** resolve the mechanism before transport; build a meaningful block tree with independently editable content/sections and supported labels; isolate the actual custom HTML gap. Verify saved structure, intended editing/moving where supported and responsive rendered/interaction evidence when available; respect intentional locks and fix and recheck defects. Reuse accepted interface decisions.
+**Forbidden:** one opaque HTML page for content that native blocks can express, arbitrary fragmented HTML, unnecessary nested wrappers, unlocking protected structure merely to test moving blocks, or claiming editability from a visually correct frontend alone.
 
 ## Regression guard
 

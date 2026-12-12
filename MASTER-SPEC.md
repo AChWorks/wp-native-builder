@@ -47,7 +47,7 @@ The Skill is not a CMS, page builder, connector architecture, or general project
 23. **New Bridge-created plugin standard.** For a new bespoke plugin authored through the authorized Bridge workflow, use English translation-ready source, slug-matched text domain, unique namespace, `Author: ACh` and `Author URI: https://ach.li/`. This imposes no authorship rule or modification on existing/unrelated plugins.
 24. **Change isolation.** Bind exact site/object/instance and protect out-of-scope consumers of shared owners. For material shared/global changes, verify the target and representative at-risk consumers before the effect when a safe test path exists, and after application. The implementation reference owns the impact, verification and rollback procedure.
 
-**Fresh-chat independence.** With an authorized durable project source (Workspace or supplied repository/folder), a future session recovers from exact project/site identity, governing docs and its active task—including scope, acceptance, blocker, approval/review, evidence and next action—not old chats or assistant Memory. On request, help the user switch chats with a compact prompt grounded in those sources, carrying only essential gaps. Without such a source, do not promise durable recovery. Task meaning lives in project workflow; storage and transfer procedures live in `workspace-memory.md`.
+**Fresh-chat independence.** With an authorized durable project source (Workspace or supplied repository/folder), a future session recovers from exact project/site identity, governing docs and its active task—including scope, acceptance, unfinished artifact/revision, dependencies, approval/review, evidence and next action—not old chats or assistant Memory. Check recoverability before leaving material unfinished work. On request, help the user switch chats with a compact prompt grounded in those sources, carrying only essential gaps. Without such a source, do not promise durable recovery. Task meaning lives in project workflow; storage and transfer procedures live in `workspace-memory.md`.
 
 ## 3. Request classes and Project Brief
 
@@ -106,7 +106,7 @@ current suitable owner/mechanism
   -> smallest purpose-built extension when lifecycle/data/API/permissions justify it
 ```
 
-Global shell/header/footer/navigation/template/reusable surfaces must resolve their active owner. Use suitable controls for the accepted outcome and scope. A custom addition addresses a specific remaining gap. A local form/page/component edit must protect other consumers of its shared owner. The mechanism and impact procedures are in `references/implementation-decisions.md`.
+Global shell/header/footer/navigation/template/reusable surfaces must resolve their active owner, including the dynamic context of WooCommerce single and archive views. Material block-based composition preserves intended independent editability; styles follow their actual instance/shared/global scope. Use suitable controls for the accepted outcome and scope. A custom addition addresses a specific remaining gap. A local form/page/component edit must protect other consumers of its shared owner. The mechanism and impact procedures are in `references/implementation-decisions.md`.
 
 There is **no named vendor/technology preset**. Inspect actual Core/theme/builder/plugin options and choose by fit, security, compatibility, accessibility, quality, performance, licensing, ongoing support/editability, portability and rollback. Historical examples are not recommendations or migration targets.
 
@@ -123,7 +123,7 @@ Pre-user review has two layers:
 - **Static review — always applicable:** content/structure, ownership/mechanism, semantics, obvious accessibility/responsive/RTL/performance/maintainability risks.
 - **Runtime/rendered review — capability-dependent:** preview/editor/parser/live checks, invalid-block warnings, visual defects, functional verification, and write-result verification.
 
-Static review never substitutes for rendered evidence or required independent review, and lack of a renderer/validator never permits a false validation claim.
+Static review never substitutes for rendered, editor-editability or required independent-review evidence, and lack of a renderer/validator never permits a false validation claim.
 
 ## 7. Manual, connected, and Workspace behavior
 
@@ -212,4 +212,3 @@ The representative [behavior protocol](docs/BEHAVIOR-EVALS.md) governs any quant
 `MASTER-SPEC.md` owns product intent; [docs/architecture.md](docs/architecture.md) owns runtime rule architecture; [docs/PROJECT-WORKSPACE-ARCHITECTURE.md](docs/PROJECT-WORKSPACE-ARCHITECTURE.md) owns storage architecture; and [docs/BEHAVIOR-EVALS.md](docs/BEHAVIOR-EVALS.md) owns scenarios. `README.md` is the installation/usage entrypoint. `SKILL.md`, `agents/` and `references/` are the installable runtime. GitHub Issues, PRs, CI and Releases—not documentation copies—own current execution and delivery facts.
 
 Only the validated integrated/tagged runtime is eligible for the public `skill.zip`. Repository docs and tests are never packaged.
-

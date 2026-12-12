@@ -99,7 +99,7 @@ def validate(root: Path, *, quiet: bool = False) -> int:
     contains("independent task enums", project, "When WP Native Builder owns the task model", "actual contract without adding parallel states", "todo", "in_progress", "blocked", "done", "not_required", "pending", "changes_requested", "approved", "not_applicable", "draft_preview", "live")
     contains("review preview live transition", project, "Progress=`done`", "Review=`pending`", "Delivery=`draft_preview`", "until live delivery is verified")
     contains("no chat-only recovery when writable", project, "user-supplied durable project location", "maintain the existing owner", "storage procedure")
-    contains("durable task recovery fields", project, "next safe action", "governing doc/live-object links", "required approval")
+    contains("durable task recovery fields", project, "next safe action", "governing doc/live-object links", "required approval", "actual draft/preview or unfinished artifact", "remaining acceptance work", "completed work not recoverable elsewhere", "reviewed artifact and approved effect")
     contains("delegated-choice attribution", project, "explicitly delegated choices", "provisional inferences")
     contains("provider-neutral recovery routing", core, "requested fresh-chat handoff", "assistant Memory as the sole source")
     contains("boundaries recoverable in active task", project, "exact target and protected non-targets", "next safe action")
@@ -109,11 +109,13 @@ def validate(root: Path, *, quiet: bool = False) -> int:
     contains("distinct form/navigation/media ownership", impl, "Notifications", "Dynamic content listing", "Media Library")
     contains("block-theme stored override owner", impl, "wp_template", "wp_template_part", "override matching theme template/part files", "active rendered version")
     contains("effective styles owner", impl, "Global Styles", "theme.json", "parent, child, user customizations", "CSS cascade")
+    contains("style placement follows actual scope", impl, "instance/component controls", "shared block-type styles", "may affect every block of that type", "suitable stylesheet owner", "intended editor usability and frontend rendering")
+    contains("storefront uses dynamic template context", impl, "active template hierarchy", "shared Single/Archive templates", "context-aware WooCommerce blocks/queries", "conditional variants for distinct layout needs", "archive/search contexts")
     contains("block mechanism selection", impl, "block style", "variation for initial attributes/inner blocks", "supported Block Bindings", "source/attribute contract", "frontend exposure and editor access", "custom block is justified")
     contains("english slug is preference, not SEO law", impl, "maintainer naming default", "not a universal SEO rule", "Google requires English URLs")
     contains("plugin-vs-code economics", impl, "plugin can beat", "custom code", "licensing")
     contains("custom presentation requires a real capability gap", impl, "check the active owner's supported controls and placement options", "identify the unmet requirement", "extend only that part")
-    contains("material mechanism decisions use evidence and targeted consultation", impl, "discover viable routes", "small safe test", "Choose directly when evidence and accepted priorities resolve the choice", "user input is needed", "practical trade-offs", "ask the specific question")
+    contains("material mechanism decisions use evidence and targeted consultation", impl, "discover viable routes", "small safe test", "Choose directly when evidence and accepted priorities resolve the choice", "practical trade-offs", "ask the specific question only when a material decision still needs user input")
     contains("scope classification and protected consumers", impl, "local, reused/shared or global", "protected non-targets")
     contains("Synced Pattern update semantics", impl, "Unsynced Pattern", "Synced Pattern for deliberately shared structure/changes")
     contains("Synced Pattern instance override", impl, "Pattern Overrides", "instance-local", "consumers")
@@ -146,6 +148,7 @@ def validate(root: Path, *, quiet: bool = False) -> int:
     gutenberg = refs["gutenberg-safety.md"]
     contains("block serialization contract", gutenberg, "serialization contract", "wp-block-*", "nested")
     contains("custom block registration and compatibility", gutenberg, "block.json", "server registration with client registration as required", "static saved content or dynamic rendering", "compatible upgrade path", "deprecations are not a sequential chain", "previously saved instances as well as new ones")
+    contains("editable block composition", gutenberg, "meaningful block tree", "individually editable within the intended template/lock contract", "only for justified gaps in supported blocks", "representative intended editor operations")
     contains("roundtrip compare and invalid warnings", gutenberg, "compare affected block structure", "Resolve invalid/recovery warnings")
     contains("unverified raw markup fallback", gutenberg, "no meaningful parser/editor validation", "safer block-aware/editor application path")
     contains("Gutenberg full-page ownership conversion", gutenberg, "explicitly accepts that ownership change", "better supported long-term mechanism")
@@ -153,8 +156,9 @@ def validate(root: Path, *, quiet: bool = False) -> int:
 
     design = refs["design-conventions.md"]
     contains("composed/standalone design", design, "standalone", "compatible interface specialist", "implementation latitude", "composed")
+    contains("rendered responsive and functional review", design, "representative narrow and wide widths", "critical intermediate layouts", "console/network/server errors", "Correct and recheck defects within approved scope")
     contains("visual a11y and localization", design, "RTL", "prefers-reduced-motion", "keyboard", "LCP")
-    contains("scoped styles protect other site surfaces", design, "stable scoped classes", "implementation reference for selector/script leakage and shared tokens/consumers")
+    contains("design routes ownership and editability", design, "[mechanism guidance](implementation-decisions.md) for style/asset ownership", "[Gutenberg guidance](gutenberg-safety.md) for editable block composition")
     contains("product claims are evidence-bound", design, "product claims", "guarantees")
 
     ws = refs["workspace-memory.md"]
@@ -168,6 +172,7 @@ def validate(root: Path, *, quiet: bool = False) -> int:
     contains("repository revision protection", ws, "file/commit version", "non-overwriting route")
     contains("read-only recovery separated from missing source", ws, "Readable but not writable durable source", "No accessible durable source")
     contains("multi-store canonical ownership", ws, "established authoritative owner per artifact", "unsanctioned parallel copies", "reconcile accepted session decisions into an existing canonical source")
+    contains("recoverability before leaving unfinished work", ws, "Before leaving materially unfinished work or switching chats", "actual work/preview locators", "without chat history")
     contains("handoff preserves project owner", ws, "resumes the established project owner and assignment", "standalone WordPress work", "preserve scope and pending gates")
     contains("read permission and privacy caveat", ws, "Hidden WordPress storage is not proof", "real read/write grants")
     contains("bounded summary not complete", ws, "bounded/truncated indexes do not prove absence", "avoid unbounded full-content lists")

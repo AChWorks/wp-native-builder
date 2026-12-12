@@ -23,8 +23,8 @@ Load applicable guidance only when it can affect the decision; reuse current gui
 |---|---|
 | Standalone substantial project intake/readiness, material project-intent gaps, WP-owned task semantics or domain-record decisions | [project-workflow.md](references/project-workflow.md) |
 | WordPress project-record discovery, recovery, persistence or requested fresh-chat handoff (“this chat is getting long”) | [workspace-memory.md](references/workspace-memory.md) |
-| Material WordPress mechanism, style/asset ownership, block/commerce extension, shared effects, custom markup/code, dependency or URL migration choice | [implementation-decisions.md](references/implementation-decisions.md) |
-| Raw block markup (including `post_content`), invalid blocks, or material block structure, registration, saved-content compatibility, serialization or version-specific block behavior | [gutenberg-safety.md](references/gutenberg-safety.md) |
+| Material page/template composition, WordPress mechanism, style/asset ownership, block/commerce extension, shared effects, custom markup/code, dependency or URL migration choice | [implementation-decisions.md](references/implementation-decisions.md) |
+| Raw block markup (including `post_content`), invalid blocks, or material block structure/composition, registration, saved-content compatibility, serialization or version-specific block behavior | [gutenberg-safety.md](references/gutenberg-safety.md) |
 | Substantial UI design/redesign, visual reference, fidelity, responsive/RTL/accessibility judgment | [design-conventions.md](references/design-conventions.md) |
 
 **Fast path:** bounded edits need no new Brief or task. Size or surface count alone does not trigger project intake or storage guidance. For substantial work, resolve only missing material project intent for the assigned outcome before building, even without persistence.
@@ -47,7 +47,7 @@ Apply stages proportionally; continue safe executable work. **Mechanism** owns b
 
 ## Choose capability before custom code
 
-Preserve suitable current theme/builder/blocks/plugins, forms, data ownership and design language. **No named theme, plugin, builder, icon set or permalink scheme is required.** Choose based on the actual project; never migrate an existing site to match examples.
+Preserve suitable current theme/builder/blocks/plugins, forms, data ownership, editor usability and design language. **No named theme, plugin, builder, icon set or permalink scheme is required.** Choose based on the actual project; never migrate an existing site to match examples.
 
 Use the [mechanism decision](references/implementation-decisions.md) for material choices between implementation routes and before adding custom markup, styling, snippets or dependencies.
 

@@ -9,7 +9,7 @@ It is **vendor-neutral and WordPress-native-first**: use the site's current Core
 - Plan substantial work from **one accepted project specification/Brief per distinct project**, asking novices only material questions; keep small changes fast
 - Respect actual WordPress ownership, supported APIs and the site's established theme, builder, plugin and data model—without fixed vendor presets
 - Protect unrelated pages, headers, components, forms and data when shared templates, selectors, hooks or Patterns are edited
-- Treat Gutenberg as a structured editor, review layout/RTL/accessibility and never claim unavailable validation
+- Build maintainable, editable Gutenberg sections, use appropriate WooCommerce templates and scoped styles, and verify editor/layout/RTL/accessibility when capabilities permit
 - Resume multi-step work from authorized Workspace/repository/folder records rather than prior chat
 - Work independently or within an established project; reuse its scope and records without repeating intake, and consult compatible specialists only when materially useful or explicitly requested
 - Require the applicable authorization for real consequential changes, not repetitive confirmation for routine reversible work
