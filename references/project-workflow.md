@@ -20,9 +20,9 @@ Use the following headings for a new canonical Project Brief (combine adjacent h
 | Governance & Delivery | Reviewers, draft/live gates, ongoing maintenance |
 | Success Criteria | Observable acceptance and completion signals |
 
-Keep **one canonical Brief per distinct project**, not one for the entire WordPress site; an accepted specification with equivalent intent satisfies it. Reuse `Project Foundation` / `project-foundation` only for the **same bound project**. With an authorized Workspace or user-supplied durable project location, maintain the existing owner or create a Brief only for a distinct project that needs one; use the [storage procedure](workspace-memory.md) for identity, reuse and late persistence. Without durable storage, use session context without promising cross-chat recovery. The Brief is not a task log, inventory or live snapshot.
+Keep **one canonical Brief per distinct project**, not per site; an equivalent accepted specification satisfies it. With an authorized Workspace or user-supplied durable project location, maintain the existing owner using the [storage procedure](workspace-memory.md) for identity, legacy reuse and late persistence. Without durable storage use session context without promising cross-chat recovery. The Brief is not a task log, inventory or live snapshot.
 
-Keep a settled brief out of routine work. If a change would alter accepted purpose, audience, scope, non-goals or quality/success constraints and was not explicitly directed, explain its impact and consult the owner before updating the brief.
+Keep a settled Brief out of routine work. For changes to accepted project intent, follow the core truth-owner rule before updating the Brief.
 
 ## 2. Documentation architecture: one owner per fact
 
@@ -64,6 +64,6 @@ After brief readiness, choose enough architecture and a coherent high-value slic
 
 Use [workspace-memory.md](workspace-memory.md) for discovery, progressive recovery, duplicate-safe creation and guarded writes. It owns the recovery procedure for Workspace and user-supplied durable project records.
 
-After a meaningful step, ensure the task recovery facts above remain available from their owning records. Persist authorized changes only at those owners; otherwise return the missing evidence/decision to the established owner.
+After meaningful progress, use the storage procedure for changed task recovery facts or return them to the established owner.
 
 For full-site launch, verify only applicable end-to-end concerns (navigation/content, key flows/forms, links/assets, accessibility/RTL/responsive, indexing-facing setup, material performance, publication and live evidence); task completion alone does not prove launch. After delivery leave durable decisions and genuine open work discoverable, not a history dump.

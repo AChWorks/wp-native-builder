@@ -22,7 +22,7 @@ The Skill is not a CMS, page builder, connector architecture, or general project
 ## 2. Stable product invariants
 
 1. **Proportional process.** Small bounded changes remain fast and do not gain project ceremony merely because Workspace exists.
-2. **Project intent before substantial build.** New sites, substantial redesigns, and genuinely multi-step/multi-surface projects establish sufficient project-level intent before material design/build whether or not persistence is available. An established project's equivalent accepted specification and bounded assignment satisfy applicable Brief coverage; persistence determines durability, not readiness.
+2. **Project intent before substantial build.** New sites, substantial redesigns, and genuinely multi-step/multi-surface projects establish sufficient project-level intent before material design/build whether or not persistence is available. An established project's equivalent accepted specification and bounded assignment satisfy the Brief domains they actually resolve; assess only remaining material gaps. Persistence determines durability, not readiness.
 3. **No intake quota.** Project Brief discovery continues in compact staged batches until every material domain is known, explicitly delegated, safely inferred, or not applicable.
 4. **Evidence before questions.** Discover decision-relevant live/project facts when possible; ask only unresolved material questions in language the user can answer.
 5. **Vendor-neutral, stack-adaptive.** No named theme/builder/plugin/icon/form or permalink default is required; reuse suitable current owners and decide by project evidence.
@@ -35,7 +35,7 @@ The Skill is not a CMS, page builder, connector architecture, or general project
 12. **Pre-user self-review.** Static review always applies; rendered/editor/parser/live checks are additive when relevant capabilities exist. Never claim evidence that was not actually obtained.
 13. **Readable naming and ownership.** Prefer English ASCII `lowercase-kebab-case` for new slugs, with safe unique prefixes; preserve existing URLs unless a deliberate migration handles links/SEO/redirects. Make edit ownership discoverable.
 14. **Low-friction safety.** Proceed with safe preparation and authorized reversible work. Check required approvals before the action produces the effect, including when saving a draft changes shared live state.
-15. **Progressive loading.** `SKILL.md` remains a compact control plane and detailed domain rules stay in shallow direct references.
+15. **Progressive loading.** `SKILL.md` remains a compact control plane and detailed domain rules stay in shallow direct references. Assigned work loads project/storage procedures only when its actual decisions or record operations need them.
 16. **Durable continuity only when persistence exists.** Persistent Workspace or another user-supplied durable project location may provide cross-chat continuity; manual mode must never pretend persistence occurred.
 17. **Live state owns live questions.** Stored project context never proves a current WordPress object/configuration is unchanged.
 18. **Bounded transient-failure recovery.** One plausible timeout/unavailable transport failure is not enough to declare a logical capability permanently unavailable; blind retry loops are forbidden.
@@ -123,7 +123,7 @@ Pre-user review has two layers:
 - **Static review — always applicable:** content/structure, ownership/mechanism, semantics, obvious accessibility/responsive/RTL/performance/maintainability risks.
 - **Runtime/rendered review — capability-dependent:** preview/editor/parser/live checks, invalid-block warnings, visual defects, functional verification, and write-result verification.
 
-Static review never substitutes for rendered evidence, and lack of a renderer/validator never permits a false validation claim.
+Static review never substitutes for rendered evidence or required independent review, and lack of a renderer/validator never permits a false validation claim.
 
 ## 7. Manual, connected, and Workspace behavior
 

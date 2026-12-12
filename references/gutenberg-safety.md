@@ -2,7 +2,7 @@
 
 Saved block markup is a **serialization contract**. For static blocks the editor recreates expected saved output from attributes and may invalidate mismatches.
 
-For justified custom blocks, prefer supported registration with `block.json` metadata and the actual server/client registration contract. Choose static saved content or dynamic rendering (or supported hybrid) by data freshness, editability and fallback needs; align attributes, supports, save/render and editor/frontend assets with the installed version. When changing existing saved output or attributes, retain a compatible upgrade path (e.g. supported block deprecations/migrations) and validate representative previously saved instances as well as new ones. Do not force a new block solely to work around an invalid serialization.
+For justified custom blocks, prefer `block.json` metadata and server registration with client registration as required by the supported editor contract. Choose static saved content or dynamic rendering (or supported hybrid) by data freshness, editability and fallback needs; align attributes, supports, save/render and editor/frontend assets with the installed version. When changing existing saved output or attributes, retain a compatible upgrade path (e.g. supported block deprecations/migrations; deprecations are not a sequential chain) and validate representative previously saved instances as well as new ones. Do not force a new block solely to work around an invalid serialization.
 
 ## Write-path preference
 
@@ -20,10 +20,10 @@ If raw block markup is unavoidable:
 
 ## Proportional mandatory self-review
 
-Before user handoff inspect ownership, balanced delimiters, affected structure and adjacent edits **statically**. When available, parse -> reserialize and **compare affected block structure**. For save validity use the current registered block's save/validation behavior or editor verification. Resolve invalid/recovery warnings and material round-trip drift before claiming editor-validated readiness. Use rendering for appearance/interaction and readback for stored state. If no meaningful parser/editor validation route exists, report the limitation and prefer a safer block-aware/editor application path. A successful structural parse or frontend render alone cannot establish editor validity.
+In the core pre-handoff static review check balanced delimiters, affected block structure and adjacent edits. When available, parse -> reserialize and **compare affected block structure**. For save validity use the current registered block's save/validation behavior or editor verification. Resolve invalid/recovery warnings and material round-trip drift before claiming editor-validated readiness. Use rendering for appearance/interaction and readback for stored state. If no meaningful parser/editor validation route exists, report the limitation and prefer a safer block-aware/editor application path. A successful structural parse or frontend render alone cannot establish editor validity.
 
 ## Repair an invalid block narrowly
 
 Find the exact block and expected-versus-stored difference using editor diagnostics where possible. Determine whether malformed attributes/source types, wrapper/class/style changes, manual markup changes, plugin/version drift or altered save behavior caused it. Preserve user data and unaffected blocks; repair using the current block contract, a supported recovery/conversion operation or a better true owner; then re-open/revalidate. Never flatten an entire page into Custom HTML for block repair unless the user explicitly accepts that ownership change **and** it is the better supported long-term mechanism; suppressing a warning is not a reason.
 
-If freeform HTML remains the correct owner, scope selectors, use accessible semantics, ensure responsive/RTL behavior and keep genuinely reusable behavior out of page-local markup. Follow implementation/design references when their separate triggers apply.
+For justified freeform HTML, follow implementation/design guidance when applicable.

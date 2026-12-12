@@ -39,6 +39,12 @@ class RuntimeContractTests(unittest.TestCase):
     def test_valid_candidate(self) -> None:
         self.assertGreaterEqual(validate(self.root, quiet=True), 50)
 
+    def test_reference_remains_in_actual_route_table(self) -> None:
+        row = next(line for line in (self.root / "SKILL.md").read_text().splitlines(keepends=True)
+                   if line.startswith("|") and "[design-conventions.md]" in line)
+        self.mutate("SKILL.md", find=row, replace="")
+        self.assert_rejected("five direct reference owners in routing table")
+
     def test_composed_project_does_not_create_parallel_tracker(self) -> None:
         self.mutate("SKILL.md", find="without creating a parallel Brief or tracker", replace="by creating a parallel tracker")
         self.assert_rejected("specialist composed-mode ownership")
@@ -179,7 +185,7 @@ class RuntimeContractTests(unittest.TestCase):
 
 
     def test_bridge_author_rule_not_globally_assigned(self) -> None:
-        self.mutate("SKILL.md", find="not existing or unrelated plugins", replace="every installed plugin")
+        self.mutate("SKILL.md", find="scoped Bridge authorship metadata", replace="authorship metadata for every installed plugin")
         self.assert_rejected("Bridge-created plugin author scope")
 
     def test_bridge_author_rule_requires_bridge_creation(self) -> None:

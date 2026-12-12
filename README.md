@@ -11,7 +11,7 @@ It is **vendor-neutral and WordPress-native-first**: use the site's current Core
 - Protect unrelated pages, headers, components, forms and data when shared templates, selectors, hooks or Patterns are edited
 - Treat Gutenberg as a structured editor, review layout/RTL/accessibility and never claim unavailable validation
 - Resume multi-step work from authorized Workspace/repository/folder records rather than prior chat
-- Work independently or within an established project; reuse its scope and records, and consult compatible specialists only when materially useful or explicitly requested
+- Work independently or within an established project; reuse its scope and records without repeating intake, and consult compatible specialists only when materially useful or explicitly requested
 - Require the applicable authorization for real consequential changes, not repetitive confirmation for routine reversible work
 
 A **new bespoke plugin authored through Bridge** receives `Author: ACh` and `Author URI: https://ach.li/`; this convention does not modify metadata or files of other installed plugins.
