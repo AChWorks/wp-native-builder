@@ -2,6 +2,8 @@
 
 Saved block markup is a **serialization contract**. For static blocks the editor recreates expected saved output from attributes and may invalidate mismatches.
 
+For justified custom blocks, prefer supported registration with `block.json` metadata and the actual server/client registration contract. Choose static saved content or dynamic rendering (or supported hybrid) by data freshness, editability and fallback needs; align attributes, supports, save/render and editor/frontend assets with the installed version. When changing existing saved output or attributes, retain a compatible upgrade path (e.g. supported block deprecations/migrations) and validate representative previously saved instances as well as new ones. Do not force a new block solely to work around an invalid serialization.
+
 ## Write-path preference
 
 Use a registered block-aware editor/API operation -> supported Pattern/template operation -> raw serialization **only if no safer route exists and current block contract is known**. `core/html` is for intentionally freeform, page-local content when native/theme/builder/plugin blocks cannot express the need cleanly; never use it merely to bypass serialization problems.

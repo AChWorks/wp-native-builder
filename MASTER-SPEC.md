@@ -22,7 +22,7 @@ The Skill is not a CMS, page builder, connector architecture, or general project
 ## 2. Stable product invariants
 
 1. **Proportional process.** Small bounded changes remain fast and do not gain project ceremony merely because Workspace exists.
-2. **Project Brief before substantial build.** New sites, substantial redesigns, and genuinely multi-step/multi-surface projects establish sufficient project-level intent before material design/build whether or not persistence is available; persistence determines durability, not Project Brief readiness.
+2. **Project intent before substantial build.** New sites, substantial redesigns, and genuinely multi-step/multi-surface projects establish sufficient project-level intent before material design/build whether or not persistence is available. An established project's equivalent accepted specification and bounded assignment satisfy applicable Brief coverage; persistence determines durability, not readiness.
 3. **No intake quota.** Project Brief discovery continues in compact staged batches until every material domain is known, explicitly delegated, safely inferred, or not applicable.
 4. **Evidence before questions.** Discover decision-relevant live/project facts when possible; ask only unresolved material questions in language the user can answer.
 5. **Vendor-neutral, stack-adaptive.** No named theme/builder/plugin/icon/form or permalink default is required; reuse suitable current owners and decide by project evidence.
@@ -30,8 +30,8 @@ The Skill is not a CMS, page builder, connector architecture, or general project
 7. **WordPress-native/public/supported surfaces first.** Prefer supported Core/theme/builder/plugin/data mechanisms over brittle internals or unnecessary custom markup/code.
 8. **Smallest maintainable change.** Preserve unrelated content, configuration, data, visual language, and ownership.
 9. **Gutenberg serialization is a contract.** Raw block markup is version/registration-sensitive and receives proportional structural/serialization/editor validation when used.
-10. **Advisor, not passive copier.** In standalone mode, clearly weak, outdated, inaccessible, confusing, or predictably unmaintainable UX/UI should be challenged with a better direction unless explicit safe fidelity governs. When Product Interface Designer already owns an active material interface decision, WP Native Builder must not independently re-decide that judgment.
-11. **Optional interface-specialist composition.** WP Native Builder remains fully useful standalone. Consultation occurs only for materially unresolved interface judgment or an explicit user request; it is never triggered merely by user-facing work or by routine render/review. A still-valid interface packet is reused regardless of which Skill initiated the composed flow, while WP Native Builder retains WordPress mechanism/lifecycle/publication authority.
+10. **Advisor, not passive copier.** In standalone mode, clearly weak, outdated, inaccessible, confusing, or predictably unmaintainable UX/UI should be challenged with a better direction unless explicit safe fidelity governs. When a compatible interface specialist already owns an active material interface decision, WP Native Builder must not independently re-decide that judgment.
+11. **Capability-based composition.** WP Native Builder remains fully useful standalone. In an established project, it performs assigned WordPress work under the existing owner rather than creating parallel project coordination, Briefs or task models. Optional specialists are selected by compatible capability, material value or explicit in-scope request; reuse native results and preserve interface judgment, WordPress mechanism/lifecycle, assignment and approval boundaries. Return bounded results to their established owners.
 12. **Pre-user self-review.** Static review always applies; rendered/editor/parser/live checks are additive when relevant capabilities exist. Never claim evidence that was not actually obtained.
 13. **Readable naming and ownership.** Prefer English ASCII `lowercase-kebab-case` for new slugs, with safe unique prefixes; preserve existing URLs unless a deliberate migration handles links/SEO/redirects. Make edit ownership discoverable.
 14. **Low-friction safety.** Proceed with safe preparation and authorized reversible work. Check required approvals before the action produces the effect, including when saving a draft changes shared live state.
@@ -150,7 +150,7 @@ Workspace is optional; an authorized user-supplied repository/project folder can
 
 ## 8. Task-state semantics
 
-Durable task dimensions remain intentionally small and independent regardless of storage backend:
+When WP Native Builder owns the task model, its dimensions remain intentionally small and independent regardless of storage backend. Otherwise reuse the established owner's actual state contract:
 
 | Dimension | Values |
 |---|---|
@@ -198,8 +198,8 @@ The enduring separation is: `SKILL.md` owns universal routing/authorization/spec
 
 For release readiness, validate the **exact distributable source and `skill.zip`** using required Skill packaging/provenance and integration/review gates. The evidence must cover:
 
-- **Scope and intent:** bounded edits stay fast; novices answer staged, jargon-free questions without an arbitrary intake quota; substantial work resolves material Brief gaps; each distinct project retains its own canonical Brief, not one per chat or site; all applicable direct runtime references route additively and load at most once
-- **WordPress correctness:** adaptive owner/mechanism-first implementation, no named vendor preset, isolated effects across pages/headers/components/forms/data, safe Gutenberg serialization and supported editor mechanisms
+- **Scope and intent:** bounded edits stay fast; novices answer staged, jargon-free questions without an arbitrary intake quota; substantial work resolves material Brief gaps; each distinct project retains its own canonical Brief or equivalent accepted specification, not one per chat or site; composed work reuses the established project/task owner; applicable direct runtime references route additively and reuse current guidance; revisit only for material gaps or changes
+- **WordPress correctness:** adaptive owner/mechanism-first implementation, no named vendor preset, isolated effects across pages/headers/components/forms/data, active style/asset and checkout owners, safe Gutenberg serialization and custom-block compatibility, supported editor mechanisms
 - **Connected continuity:** exact target-site binding, capability-neutral/manual fallback, optional project records, duplicate prevention, guarded concurrent writes, and honest truncated/ambiguous results
 - **Quality and authorization:** proportional static plus available rendered/editor/functional checks, UX/accessibility/RTL/performance, and consent for genuine consequential effects without unnecessary repeated prompts
 - **Maintainer boundaries:** new readable slugs, existing URLs preserved, source-specific document owners, and ACh author/URI **only for new bespoke plugins authored through Bridge**, with unrelated plugins unaffected

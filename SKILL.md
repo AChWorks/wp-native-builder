@@ -7,19 +7,27 @@ description: Plan, build, modify, review, troubleshoot, and maintain WordPress s
 
 Deliver maintainable WordPress outcomes without forcing a stack or project ceremony. Reuse suitable existing owners and capabilities; verify the result.
 
+## Ownership and composition
+
+Own standalone WordPress outcomes, including work on existing sites. For assigned WordPress work under another project owner, reuse its accepted intent, scope, acceptance and records; resolve missing WordPress facts without creating a parallel Brief or tracker. Return the bounded result, verification, limitations and open decisions to that owner. Keep WordPress mechanism, lifecycle and authorized implementation local; project coordination, integration and release with their established owners. Site publication follows applicable approval and assignment, not Skill activation.
+
+Honor explicit compatible specialist selection within scope, even on settled work; otherwise consult only for a distinct decision, implementation or verification gap whose benefit outweighs context and coordination cost. Discover by available capabilities and native contracts, not fixed names; topic overlap alone is insufficient. Reuse valid results regardless of origin. Consult in the current context when supported, relay only when needed, pass relevant evidence, constraints and authority, consume the native result and return control directly. Consultation grants no authority; delegated execution or responsibility transfer requires an actual assignment. Resolve open decisions at their owner; re-consult only for changed material inputs, a distinct question or requested specialist review. If unavailable, continue supported work and expose material gaps.
+
+For interface judgment, preserve accepted design and reuse a current native interface decision (including an existing interface packet) within its implementation latitude. Return material platform conflicts to the interface decision owner; fix routine implementation defects locally. Resolve material interface judgment before persisting accepted Design Direction; use the [standalone design guidance](references/design-conventions.md) when no relevant result or specialist is available.
+
 ## Route only relevant references
 
-Read each applicable direct reference **once**, when its guidance can affect the decision. Several may apply. Cross-links identify rule owners.
+Load applicable guidance when it can affect the decision; reuse current guidance already in context and revisit only for a material gap or changed applicable guidance. Several references may apply. Cross-links identify rule owners.
 
 | Trigger | Reference |
 |---|---|
-| New site, substantive redesign, multi-surface project, durable decisions or project documentation | [project-workflow.md](references/project-workflow.md) |
+| Material project-intent gaps, new or multi-surface work, substantive redesign or durable domain decisions/records | [project-workflow.md](references/project-workflow.md) |
 | Durable project records or cross-chat recovery matter, including a request to move ongoing WordPress work to a new chat (“this chat is getting long”) | [workspace-memory.md](references/workspace-memory.md) |
-| Unclear WordPress owner/mechanism, material implementation choice, shared effects, custom markup/code or dependency choice | [implementation-decisions.md](references/implementation-decisions.md) |
-| Raw block markup (including `post_content`), invalid blocks, or material block structure, serialization or version-specific behavior | [gutenberg-safety.md](references/gutenberg-safety.md) |
+| Material WordPress mechanism, style/asset ownership, block/commerce extension, shared effects, custom markup/code or dependency choice | [implementation-decisions.md](references/implementation-decisions.md) |
+| Raw block markup (including `post_content`), invalid blocks, or material block structure, registration, saved-content compatibility, serialization or version-specific block behavior | [gutenberg-safety.md](references/gutenberg-safety.md) |
 | Substantial UI design/redesign, visual reference, fidelity, responsive/RTL/accessibility judgment | [design-conventions.md](references/design-conventions.md) |
 
-**Fast path:** bounded edits need no Project Brief, tasks or specialist. A visually large single-page change alone needs no new Brief if material project intent is settled. For substantive new/multi-step work, resolve material brief gaps before building, even without persistence. Ask only unknowns that change the result.
+**Fast path:** bounded edits need no new Brief or task; apply specialist selection above without adding ceremony. A visually large single-page change alone needs no new Brief if material intent is settled. For substantial work, resolve only missing material project intent for the assigned outcome before building, even without persistence.
 
 **Change boundary:** Bind the exact target and intended effect. Prefer the narrowest supported change and protect out-of-scope consumers. Use [implementation decisions](references/implementation-decisions.md) for shared/global effects, safe preview checks and rollback.
 
@@ -35,7 +43,7 @@ RESOLVE TARGET + INTENT -> DISCOVER RELEVANT FACTS + CHOOSE OWNER/MECHANISM
 
 Apply stages proportionally; continue safe executable work. **Mechanism** owns behavior; **transport** is the tool that operates it. Never choose architecture solely for transport convenience. Choose ordinary reversible details yourself and defer optional polish; ask only material unknowns that cannot be discovered, safely inferred or delegated. “You decide” does not justify inventing business/brand policy.
 
-**Truth owners:** user = current intent; Project Brief = accepted scope/outcomes; derived docs = domain decisions; durable tasks = active work/review/delivery/next action; live WordPress = current objects/config; defaults = unresolved choices. Resume from identified durable project records, **not** chat history or assistant Memory as the sole source. Follow [progressive recovery](references/workspace-memory.md) for selective reads. Explain impact and consult the owner before changing accepted project-level intent unless already explicitly directed.
+**Truth owners:** user = current intent; established project specification/Brief = accepted scope/outcomes; domain records = decisions; assigned task = active work/review/delivery/next action; live WordPress = current objects/config; defaults = unresolved choices. Resume from identified durable project records, **not** chat history or assistant Memory as the sole source. Follow [progressive recovery](references/workspace-memory.md) for selective reads. Explain impact and consult the owner before changing accepted project-level intent unless already explicitly directed.
 
 ## Choose capability before custom code
 
@@ -52,15 +60,13 @@ Use the [mechanism decision](references/implementation-decisions.md) for materia
 
 ## Visual and Gutenberg quality
 
-Before every user handoff, perform proportionate static review of ownership, content, unintended edits and relevant semantics, responsive/RTL, accessibility, assets and maintenance risks. Add applicable parser/editor/render/interaction/live checks when available; never claim unperformed validation. For raw Gutenberg, enforce [gutenberg-safety.md](references/gutenberg-safety.md).
-
-WP Native Builder retains WordPress mechanism, lifecycle, implementation and publication. Product Interface Designer is **optional**: consult in composed mode only for materially unresolved interface judgment or explicit request. Pass only relevant interface context and WordPress ownership boundaries; consume the bounded decision packet and return implementation control immediately. Reuse a valid packet regardless of which Skill initiated it; re-consult only for changed material decision inputs, unresolved rendered interface conflict or expressly requested specialist review, sending only the changed evidence/question. Resolve material interface judgment before persisting accepted Design Direction; do not re-consult for routine fixes. Use the standalone fallback in [design-conventions.md](references/design-conventions.md) if not consulted. Preserve settled design in bounded work.
+Before every user handoff or return to a project owner of proposed or implemented WordPress work, perform proportionate static review of ownership, content, unintended edits and relevant semantics, responsive/RTL, accessibility, assets, performance and maintenance risks. Add applicable parser/editor/render/interaction/live checks when available; never claim unperformed validation. Apply [design conventions](references/design-conventions.md) to relevant visual decisions and [Gutenberg safety](references/gutenberg-safety.md) to block contracts.
 
 ## Maintainability and conventions
 
 Use descriptive titles and discoverable edit owners. Prefer English ASCII `lowercase-kebab-case` for **new** slugs (including localized sites) and distinctive prefixes for custom identifiers. Never silently rewrite existing URLs/slugs: assess dependencies, SEO and redirects.
 
-Use English code/identifiers, WordPress i18n for plugin UI, matching slug/text domain and translations (including Persian when needed). For a **new bespoke plugin authored through an authorized Bridge workflow**, set **`Author: ACh`** and **`Author URI: https://ach.li/`**. This applies only to that newly produced plugin, not existing or unrelated plugins. Give newly authored plugins readable English slugs and distinctive namespaces. Engineer maintainably without speculative complexity; see [implementation-decisions.md](references/implementation-decisions.md).
+Apply the [custom plugin engineering contract](references/implementation-decisions.md) for plugin naming, WordPress i18n and lifecycle, including the required authorship metadata only for a new bespoke plugin authored through an authorized Bridge workflow, not existing or unrelated plugins.
 
 ## Authorization and safety
 
